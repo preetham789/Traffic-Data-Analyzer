@@ -1,0 +1,721 @@
+record_id,sensor_id,date,day,hour,location,road_type,direction,lane_count,vehicle_count,average_speed,weather,temperature_c,rainfall_mm,signal_cycle_seconds,incident_reported,construction_zone,public_event,occupancy_percent,travel_time_minutes,congestion_index
+1,SEN-1001,2026-02-01,Sunday,0,Tech Park Gate,Business,Eastbound,4,43,37.22,Heavy Rain,24.15,19.09,61,0,0,0,29.74,22.03,26.68
+2,SEN-1002,2026-02-01,Sunday,1,Ring Road North,Arterial,Southbound,4,40,48.53,Rain,25.33,10.36,61,0,0,0,26.17,25.6,15.07
+3,SEN-1003,2026-02-01,Sunday,2,University Circle,Institutional,Southbound,3,30,38.75,Clear,36.7,0.0,61,0,0,0,5.0,19.71,5.47
+4,SEN-1004,2026-02-01,Sunday,3,Airport Link,Expressway,Southbound,6,108,65.29,Cloudy,33.9,0.9,63,0,0,0,26.05,17.31,13.05
+5,SEN-1005,2026-02-01,Sunday,4,Tech Park Gate,Business,Westbound,4,30,43.37,Clear,24.49,0.0,61,0,0,0,10.8,16.94,4.11
+6,SEN-1006,2026-02-01,Sunday,5,Airport Link,Expressway,Southbound,6,111,72.65,Clear,21.8,0.0,63,0,0,0,22.39,20.79,10.13
+7,SEN-1007,2026-02-01,Sunday,6,Tech Park Gate,Business,Southbound,4,143,40.2,Clear,30.82,0.0,65,0,0,0,18.45,28.16,19.57
+8,SEN-1008,2026-02-01,Sunday,7,Ring Road North,Arterial,Southbound,4,315,44.65,Rain,37.22,6.06,73,0,0,0,56.4,30.32,52.71
+9,SEN-1009,2026-02-01,Sunday,8,Tech Park Gate,Business,Westbound,4,207,38.13,Cloudy,20.72,0.08,68,0,0,0,40.52,22.58,31.53
+10,SEN-1010,2026-02-01,Sunday,9,University Circle,Institutional,Westbound,3,214,14.54,Heavy Rain,37.7,28.66,71,0,0,0,61.08,29.69,59.85
+11,SEN-1011,2026-02-01,Sunday,10,Residential Avenue,Residential,Westbound,2,58,20.69,Cloudy,30.8,1.36,64,0,1,0,21.05,26.12,27.07
+12,SEN-1012,2026-02-01,Sunday,11,Airport Link,Expressway,Southbound,6,190,70.55,Clear,37.25,0.0,65,0,0,0,23.57,23.3,17.33
+13,SEN-1013,2026-02-01,Sunday,12,Market Junction,Commercial,Northbound,3,112,37.91,Clear,19.26,0.0,66,0,0,0,16.13,19.89,20.44
+14,SEN-1014,2026-02-01,Sunday,13,Residential Avenue,Residential,Eastbound,2,63,32.01,Cloudy,18.78,0.03,65,0,0,0,13.32,25.52,20.44
+15,SEN-1015,2026-02-01,Sunday,14,Airport Link,Expressway,Eastbound,6,168,57.68,Fog,18.1,1.25,64,0,0,0,31.01,27.36,29.73
+16,SEN-1016,2026-02-01,Sunday,15,Tech Park Gate,Business,Southbound,4,138,38.87,Rain,30.25,8.59,65,0,0,0,37.84,23.37,28.48
+17,SEN-1017,2026-02-01,Sunday,16,Residential Avenue,Residential,Northbound,2,84,31.5,Cloudy,21.34,0.75,67,0,0,0,23.85,23.62,26.19
+18,SEN-1018,2026-02-01,Sunday,17,Residential Avenue,Residential,Eastbound,2,188,29.89,Clear,26.89,0.0,75,0,0,0,53.19,32.11,51.45
+19,SEN-1019,2026-02-01,Sunday,18,Tech Park Gate,Business,Northbound,4,252,25.87,Fog,32.04,0.41,70,0,0,0,45.17,26.61,48.88
+20,SEN-1020,2026-02-01,Sunday,19,Tech Park Gate,Business,Westbound,4,303,34.73,Cloudy,21.84,0.02,72,0,0,0,56.51,26.61,44.66
+21,SEN-1021,2026-02-01,Sunday,20,Residential Avenue,Residential,Westbound,2,63,36.76,Clear,27.3,0.0,65,0,0,0,26.37,22.59,17.24
+22,SEN-1022,2026-02-01,Sunday,21,Airport Link,Expressway,Northbound,6,226,63.46,Cloudy,37.86,0.97,66,0,0,0,22.84,26.53,23.82
+23,SEN-1023,2026-02-01,Sunday,22,Airport Link,Expressway,Eastbound,6,198,71.57,Cloudy,36.04,1.12,65,0,0,0,32.22,25.37,21.26
+24,SEN-1024,2026-02-01,Sunday,23,Residential Avenue,Residential,Southbound,2,37,32.9,Cloudy,27.7,0.21,63,0,0,0,9.43,24.7,13.33
+25,SEN-1025,2026-02-02,Monday,0,Ring Road North,Arterial,Westbound,4,122,35.39,Cloudy,32.06,1.39,65,1,0,0,36.23,28.37,39.09
+26,SEN-1026,2026-02-02,Monday,1,University Circle,Institutional,Eastbound,3,30,35.61,Cloudy,24.16,1.43,61,0,0,0,14.15,20.82,8.67
+27,SEN-1027,2026-02-02,Monday,2,Market Junction,Commercial,Southbound,3,64,34.92,Rain,30.98,10.49,63,0,0,0,19.41,21.09,21.28
+28,SEN-1028,2026-02-02,Monday,3,Ring Road North,Arterial,Westbound,4,122,50.45,Rain,26.27,6.55,65,0,0,0,29.62,23.1,26.29
+29,SEN-1029,2026-02-02,Monday,4,Tech Park Gate,Business,Southbound,4,130,36.7,Rain,29.75,2.02,65,0,0,0,25.6,22.07,27.39
+30,SEN-1030,2026-02-02,Monday,5,Market Junction,Commercial,Westbound,3,35,34.28,Clear,19.8,0.0,61,0,1,0,15.42,16.07,14.39
+31,SEN-1031,2026-02-02,Monday,6,Market Junction,Commercial,Southbound,3,200,31.61,Clear,28.26,0.0,71,0,0,0,34.78,26.66,36.49
+32,SEN-1032,2026-02-02,Monday,7,Tech Park Gate,Business,Southbound,4,296,30.54,Rain,21.58,10.47,72,0,0,0,57.43,24.82,50.11
+33,SEN-1033,2026-02-02,Monday,8,University Circle,Institutional,Westbound,3,281,29.47,Clear,29.38,0.0,75,0,0,0,58.76,29.4,51.27
+34,SEN-1034,2026-02-02,Monday,9,Ring Road North,Arterial,Eastbound,4,352,34.62,Cloudy,19.6,0.31,74,1,0,0,84.07,30.84,70.57
+35,SEN-1035,2026-02-02,Monday,10,Tech Park Gate,Business,Southbound,4,209,34.5,Cloudy,25.47,0.99,68,0,1,0,40.48,26.25,39.8
+36,SEN-1000,2026-02-02,Monday,11,University Circle,Institutional,Westbound,3,187,28.32,Cloudy,20.13,0.1,70,0,0,0,48.18,30.14,37.32
+37,SEN-1001,2026-02-02,Monday,12,Tech Park Gate,Business,Eastbound,4,172,43.15,Clear,33.14,0.0,67,0,0,0,24.35,28.47,23.54
+38,SEN-1002,2026-02-02,Monday,13,Residential Avenue,Residential,Southbound,2,117,31.04,Clear,37.59,0.0,69,0,0,0,38.81,18.59,32.02
+39,SEN-1003,2026-02-02,Monday,14,Airport Link,Expressway,Westbound,6,230,66.55,Cloudy,36.46,1.47,66,0,0,0,25.14,24.32,24.18
+40,SEN-1004,2026-02-02,Monday,15,Tech Park Gate,Business,Westbound,4,154,28.21,Clear,29.26,0.0,66,1,0,0,43.63,26.0,40.27
+41,SEN-1005,2026-02-02,Monday,16,Market Junction,Commercial,Northbound,3,190,35.33,Cloudy,19.55,1.3,70,0,0,0,43.94,28.43,37.87
+42,SEN-1006,2026-02-02,Monday,17,Tech Park Gate,Business,Eastbound,4,203,42.8,Clear,31.46,0.0,68,0,0,0,29.19,24.76,27.78
+43,SEN-1007,2026-02-02,Monday,18,Tech Park Gate,Business,Southbound,4,343,30.23,Fog,18.07,0.63,74,0,0,0,58.91,24.94,61.34
+44,SEN-1008,2026-02-02,Monday,19,Residential Avenue,Residential,Eastbound,2,201,14.25,Clear,18.75,0.0,76,0,1,0,77.23,30.21,63.01
+45,SEN-1009,2026-02-02,Monday,20,Tech Park Gate,Business,Westbound,4,218,14.71,Heavy Rain,24.04,28.45,69,0,1,0,63.35,36.86,58.63
+46,SEN-1010,2026-02-02,Monday,21,Tech Park Gate,Business,Southbound,4,131,43.17,Clear,31.25,0.0,65,0,0,0,16.74,23.83,17.93
+47,SEN-1011,2026-02-02,Monday,22,Airport Link,Expressway,Southbound,6,250,58.05,Fog,35.37,1.66,66,0,0,0,34.27,23.43,37.21
+48,SEN-1012,2026-02-02,Monday,23,Airport Link,Expressway,Eastbound,6,271,50.02,Rain,34.19,7.36,67,0,1,0,62.98,25.53,42.32
+49,SEN-1013,2026-02-03,Tuesday,0,Market Junction,Commercial,Eastbound,3,88,43.6,Clear,29.18,0.0,64,0,0,0,11.22,18.68,16.06
+50,SEN-1014,2026-02-03,Tuesday,1,Market Junction,Commercial,Eastbound,3,87,42.96,Cloudy,33.14,0.6,64,0,0,0,31.23,20.99,19.07
+51,SEN-1015,2026-02-03,Tuesday,2,Tech Park Gate,Business,Northbound,4,123,37.06,Rain,36.52,7.88,65,0,0,0,19.65,23.23,26.43
+52,SEN-1016,2026-02-03,Tuesday,3,Airport Link,Expressway,Northbound,6,166,70.03,Clear,26.95,0.0,64,0,0,0,23.52,20.39,15.14
+53,SEN-1017,2026-02-03,Tuesday,4,Residential Avenue,Residential,Westbound,2,46,23.05,Fog,26.42,1.74,63,0,0,0,25.07,23.21,26.99
+54,SEN-1018,2026-02-03,Tuesday,5,Residential Avenue,Residential,Southbound,2,30,22.45,Rain,25.59,6.95,62,0,0,0,21.74,17.5,17.81
+55,SEN-1019,2026-02-03,Tuesday,6,Tech Park Gate,Business,Northbound,4,223,23.92,Fog,20.79,0.97,69,1,0,0,60.17,30.02,64.12
+56,SEN-1020,2026-02-03,Tuesday,7,Residential Avenue,Residential,Northbound,2,191,29.56,Clear,27.18,0.0,75,0,0,0,51.31,32.54,52.27
+57,SEN-1021,2026-02-03,Tuesday,8,Residential Avenue,Residential,Eastbound,2,274,14.12,Clear,18.64,0.0,82,0,1,0,100.0,32.61,82.99
+58,SEN-1022,2026-02-03,Tuesday,9,Ring Road North,Arterial,Southbound,4,314,54.36,Cloudy,25.19,1.45,73,0,0,0,55.78,27.34,46.17
+59,SEN-1023,2026-02-03,Tuesday,10,University Circle,Institutional,Northbound,3,128,29.25,Rain,23.87,6.42,67,0,0,0,33.32,24.54,32.95
+60,SEN-1024,2026-02-03,Tuesday,11,Ring Road North,Arterial,Southbound,4,223,44.5,Rain,24.64,9.0,69,0,0,0,49.7,23.13,40.12
+61,SEN-1025,2026-02-03,Tuesday,12,University Circle,Institutional,Westbound,3,184,27.44,Fog,28.03,0.36,70,0,0,0,43.65,29.31,47.97
+62,SEN-1026,2026-02-03,Tuesday,13,Airport Link,Expressway,Westbound,6,228,64.05,Clear,24.53,0.0,66,0,0,0,5.49,19.16,20.8
+63,SEN-1027,2026-02-03,Tuesday,14,Tech Park Gate,Business,Westbound,4,121,40.15,Cloudy,26.47,0.73,65,0,0,0,34.25,24.1,19.76
+64,SEN-1028,2026-02-03,Tuesday,15,Airport Link,Expressway,Northbound,6,223,68.95,Clear,19.64,0.0,66,0,0,0,26.01,22.06,20.34
+65,SEN-1029,2026-02-03,Tuesday,16,Tech Park Gate,Business,Westbound,4,193,29.84,Fog,20.59,0.31,68,0,0,0,40.98,27.48,40.81
+66,SEN-1030,2026-02-03,Tuesday,17,University Circle,Institutional,Westbound,3,315,23.67,Rain,36.16,6.92,77,0,0,0,69.54,31.3,67.07
+67,SEN-1031,2026-02-03,Tuesday,18,Market Junction,Commercial,Northbound,3,306,9.34,Heavy Rain,26.31,26.28,77,0,1,0,88.59,29.37,84.63
+68,SEN-1032,2026-02-03,Tuesday,19,Residential Avenue,Residential,Southbound,2,243,19.94,Clear,22.11,0.0,80,0,0,0,73.69,30.71,66.51
+69,SEN-1033,2026-02-03,Tuesday,20,Airport Link,Expressway,Eastbound,6,229,62.68,Cloudy,23.44,1.23,66,0,0,0,28.61,26.8,24.09
+70,SEN-1034,2026-02-03,Tuesday,21,University Circle,Institutional,Westbound,3,128,30.68,Clear,35.91,0.0,67,0,0,0,24.68,21.31,23.35
+71,SEN-1035,2026-02-03,Tuesday,22,Airport Link,Expressway,Northbound,6,340,66.81,Cloudy,25.04,0.17,69,0,0,1,55.65,25.94,44.22
+72,SEN-1000,2026-02-03,Tuesday,23,Residential Avenue,Residential,Eastbound,2,88,27.97,Cloudy,36.8,0.51,67,0,0,0,39.47,23.19,27.28
+73,SEN-1001,2026-02-04,Wednesday,0,Market Junction,Commercial,Eastbound,3,81,38.43,Clear,30.21,0.0,64,0,0,0,13.68,19.44,14.78
+74,SEN-1002,2026-02-04,Wednesday,1,University Circle,Institutional,Northbound,3,32,38.41,Cloudy,27.19,0.08,61,0,0,0,11.01,21.06,9.04
+75,SEN-1003,2026-02-04,Wednesday,2,Tech Park Gate,Business,Westbound,4,76,44.66,Clear,32.25,0.0,63,0,0,0,16.89,19.42,10.4
+76,SEN-1004,2026-02-04,Wednesday,3,Residential Avenue,Residential,Northbound,2,30,26.36,Clear,21.63,0.0,62,0,0,0,21.25,23.9,8.21
+77,SEN-1005,2026-02-04,Wednesday,4,Tech Park Gate,Business,Northbound,4,138,39.36,Rain,27.44,8.19,65,0,0,0,23.34,21.26,28.48
+78,SEN-1006,2026-02-04,Wednesday,5,Tech Park Gate,Business,Eastbound,4,114,42.1,Cloudy,20.23,1.09,64,0,0,0,30.81,19.24,18.8
+79,SEN-1007,2026-02-04,Wednesday,6,Ring Road North,Arterial,Northbound,4,193,48.71,Cloudy,21.1,0.02,68,0,0,0,21.07,25.79,29.61
+80,SEN-1008,2026-02-04,Wednesday,7,Market Junction,Commercial,Southbound,3,289,33.42,Clear,37.97,0.0,76,0,0,0,76.25,32.15,52.73
+81,SEN-1009,2026-02-04,Wednesday,8,Airport Link,Expressway,Northbound,6,401,58.2,Rain,27.08,6.45,71,0,0,0,56.31,27.35,46.18
+82,SEN-1010,2026-02-04,Wednesday,9,Ring Road North,Arterial,Eastbound,4,348,43.38,Clear,35.78,0.0,74,0,0,0,56.55,30.85,47.62
+83,SEN-1011,2026-02-04,Wednesday,10,Airport Link,Expressway,Westbound,6,286,63.19,Clear,19.3,0.0,67,0,0,0,39.44,23.05,26.09
+84,SEN-1012,2026-02-04,Wednesday,11,Tech Park Gate,Business,Northbound,4,212,43.18,Clear,22.39,0.0,68,0,0,0,46.35,24.59,29.01
+85,SEN-1013,2026-02-04,Wednesday,12,Market Junction,Commercial,Northbound,3,178,28.99,Cloudy,33.79,1.21,69,0,1,0,60.97,25.94,43.68
+86,SEN-1014,2026-02-04,Wednesday,13,Airport Link,Expressway,Westbound,6,223,71.89,Clear,31.24,0.0,66,0,0,0,33.26,25.09,20.34
+87,SEN-1015,2026-02-04,Wednesday,14,Ring Road North,Arterial,Westbound,4,161,53.56,Clear,24.1,0.0,66,0,0,0,16.6,20.24,22.03
+88,SEN-1016,2026-02-04,Wednesday,15,Tech Park Gate,Business,Southbound,4,212,39.34,Clear,19.39,0.0,68,0,0,0,38.48,19.63,29.01
+89,SEN-1017,2026-02-04,Wednesday,16,Ring Road North,Arterial,Northbound,4,216,39.55,Heavy Rain,28.46,22.0,69,0,0,0,58.82,24.98,50.36
+90,SEN-1018,2026-02-04,Wednesday,17,Tech Park Gate,Business,Eastbound,4,323,29.66,Heavy Rain,22.57,15.7,73,0,0,0,74.65,30.14,65.0
+91,SEN-1019,2026-02-04,Wednesday,18,Market Junction,Commercial,Northbound,3,303,26.51,Cloudy,24.84,0.83,76,0,0,0,44.92,30.55,58.48
+92,SEN-1020,2026-02-04,Wednesday,19,Tech Park Gate,Business,Northbound,4,301,40.47,Clear,35.25,0.0,72,0,0,0,49.17,25.15,41.19
+93,SEN-1021,2026-02-04,Wednesday,20,University Circle,Institutional,Southbound,3,128,31.79,Clear,19.72,0.0,67,0,0,0,24.6,26.22,23.35
+94,SEN-1022,2026-02-04,Wednesday,21,Airport Link,Expressway,Westbound,6,297,49.82,Heavy Rain,31.02,17.91,68,0,0,0,68.03,30.49,47.89
+95,SEN-1023,2026-02-04,Wednesday,22,Ring Road North,Arterial,Eastbound,4,219,47.64,Cloudy,22.09,0.52,69,0,0,0,42.99,25.03,33.17
+96,SEN-1024,2026-02-04,Wednesday,23,Ring Road North,Arterial,Westbound,4,224,43.67,Rain,18.64,11.6,69,0,0,0,41.81,24.9,40.25
+97,SEN-1025,2026-02-05,Thursday,0,Ring Road North,Arterial,Southbound,4,50,49.26,Clear,19.85,0.0,62,0,0,0,8.24,19.46,6.84
+98,SEN-1026,2026-02-05,Thursday,1,Airport Link,Expressway,Southbound,6,113,60.49,Clear,32.91,0.0,63,0,1,0,8.2,19.49,18.31
+99,SEN-1027,2026-02-05,Thursday,2,University Circle,Institutional,Southbound,3,40,32.09,Cloudy,30.8,0.74,62,0,0,0,7.18,19.08,10.5
+100,SEN-1028,2026-02-05,Thursday,3,University Circle,Institutional,Southbound,3,31,23.15,Clear,32.15,0.0,61,1,0,0,25.58,24.93,24.86
+101,SEN-1029,2026-02-05,Thursday,4,Airport Link,Expressway,Northbound,6,158,63.09,Cloudy,21.41,1.08,64,0,1,0,35.79,25.81,25.61
+102,SEN-1030,2026-02-05,Thursday,5,University Circle,Institutional,Southbound,3,39,37.79,Clear,31.86,0.0,62,0,0,0,9.06,16.85,7.12
+103,SEN-1031,2026-02-05,Thursday,6,Residential Avenue,Residential,Westbound,2,95,33.2,Clear,21.42,0.0,67,0,0,0,27.57,23.47,26.0
+104,SEN-1032,2026-02-05,Thursday,7,Residential Avenue,Residential,Southbound,2,215,16.05,Rain,31.29,2.66,77,0,0,0,82.22,36.59,68.44
+105,SEN-1033,2026-02-05,Thursday,8,Ring Road North,Arterial,Northbound,4,393,42.32,Rain,25.57,3.93,76,0,0,0,51.91,32.26,63.38
+106,SEN-1034,2026-02-05,Thursday,9,Ring Road North,Arterial,Westbound,4,305,43.57,Clear,33.01,0.0,72,0,1,0,45.9,31.06,49.74
+107,SEN-1035,2026-02-05,Thursday,10,Residential Avenue,Residential,Eastbound,2,112,13.87,Cloudy,34.62,1.05,69,0,1,0,47.8,25.48,41.85
+108,SEN-1000,2026-02-05,Thursday,11,Market Junction,Commercial,Northbound,3,160,31.55,Cloudy,24.82,0.29,68,0,0,0,31.16,25.25,32.39
+109,SEN-1001,2026-02-05,Thursday,12,Ring Road North,Arterial,Southbound,4,167,53.65,Clear,28.87,0.0,66,0,0,0,28.06,19.47,22.85
+110,SEN-1002,2026-02-05,Thursday,13,Tech Park Gate,Business,Northbound,4,202,42.89,Cloudy,33.05,0.38,68,0,0,0,40.79,20.72,30.84
+111,SEN-1003,2026-02-05,Thursday,14,Market Junction,Commercial,Eastbound,3,138,40.47,Clear,28.98,0.0,67,0,0,0,28.35,20.02,25.18
+112,SEN-1004,2026-02-05,Thursday,15,Market Junction,Commercial,Southbound,3,156,34.53,Clear,20.16,0.0,68,0,0,0,42.56,25.26,28.46
+113,SEN-1005,2026-02-05,Thursday,16,Ring Road North,Arterial,Eastbound,4,209,51.7,Clear,24.95,0.0,68,0,0,0,33.7,26.41,28.6
+114,SEN-1006,2026-02-05,Thursday,17,Market Junction,Commercial,Westbound,3,311,28.6,Cloudy,33.95,0.92,77,0,0,0,66.01,35.1,59.94
+115,SEN-1007,2026-02-05,Thursday,18,Market Junction,Commercial,Northbound,3,391,27.48,Cloudy,21.34,0.27,81,0,0,1,79.85,33.75,84.54
+116,SEN-1008,2026-02-05,Thursday,19,Ring Road North,Arterial,Northbound,4,297,47.02,Clear,33.94,0.0,72,0,0,0,41.89,25.1,40.64
+117,SEN-1009,2026-02-05,Thursday,20,University Circle,Institutional,Southbound,3,76,36.25,Clear,18.39,0.0,64,0,0,0,25.49,19.27,13.87
+118,SEN-1010,2026-02-05,Thursday,21,Tech Park Gate,Business,Northbound,4,170,43.82,Clear,27.04,0.0,67,0,0,0,25.91,26.25,23.26
+119,SEN-1011,2026-02-05,Thursday,22,Residential Avenue,Residential,Northbound,2,105,27.08,Fog,22.09,1.61,68,0,0,0,48.09,31.43,43.14
+120,SEN-1012,2026-02-05,Thursday,23,Tech Park Gate,Business,Westbound,4,129,40.2,Clear,23.19,0.0,65,0,0,0,27.32,17.57,17.65
+121,SEN-1013,2026-02-06,Friday,0,Tech Park Gate,Business,Westbound,4,101,41.95,Clear,23.43,0.0,64,0,0,0,15.07,19.7,13.82
+122,SEN-1014,2026-02-06,Friday,1,University Circle,Institutional,Westbound,3,64,29.32,Rain,25.11,11.23,63,0,0,0,19.29,26.92,21.28
+123,SEN-1015,2026-02-06,Friday,2,Tech Park Gate,Business,Southbound,4,149,38.37,Clear,36.22,0.0,66,0,0,0,27.63,19.04,20.39
+124,SEN-1016,2026-02-06,Friday,3,Tech Park Gate,Business,Westbound,4,145,40.58,Rain,22.02,8.36,66,0,0,0,44.67,17.77,29.44
+125,SEN-1017,2026-02-06,Friday,4,Ring Road North,Arterial,Southbound,4,154,48.08,Cloudy,18.16,1.47,66,0,0,0,30.41,21.24,24.27
+126,SEN-1018,2026-02-06,Friday,5,Market Junction,Commercial,Eastbound,3,76,37.4,Clear,36.62,0.0,64,0,0,0,18.5,17.46,13.87
+127,SEN-1019,2026-02-06,Friday,6,Tech Park Gate,Business,Northbound,4,161,40.15,Cloudy,26.2,1.01,66,0,0,0,19.52,21.89,25.23
+128,SEN-1020,2026-02-06,Friday,7,Tech Park Gate,Business,Southbound,4,270,36.13,Cloudy,29.06,1.46,71,0,0,0,45.16,23.25,40.15
+129,SEN-1021,2026-02-06,Friday,8,Ring Road North,Arterial,Northbound,4,312,42.33,Clear,18.32,0.0,73,0,1,0,47.57,29.5,50.69
+130,SEN-1022,2026-02-06,Friday,9,Tech Park Gate,Business,Southbound,4,296,32.38,Rain,29.68,8.18,72,0,0,0,54.37,26.18,50.11
+131,SEN-1023,2026-02-06,Friday,10,University Circle,Institutional,Northbound,3,118,35.57,Clear,33.48,0.0,66,0,0,0,39.59,21.87,21.53
+132,SEN-1024,2026-02-06,Friday,11,Airport Link,Expressway,Westbound,6,219,63.33,Rain,34.03,11.94,66,0,0,0,53.94,20.23,29.58
+133,SEN-1025,2026-02-06,Friday,12,Market Junction,Commercial,Eastbound,3,206,17.25,Clear,36.1,0.0,71,1,0,0,64.24,29.32,56.79
+134,SEN-1026,2026-02-06,Friday,13,Residential Avenue,Residential,Northbound,2,132,27.42,Clear,30.59,0.0,71,0,0,0,39.96,27.0,36.13
+135,SEN-1027,2026-02-06,Friday,14,University Circle,Institutional,Westbound,3,137,32.13,Clear,18.6,0.0,67,0,0,0,28.46,18.5,25.0
+136,SEN-1028,2026-02-06,Friday,15,Airport Link,Expressway,Southbound,6,242,67.51,Clear,19.07,0.0,66,0,0,0,35.52,25.54,22.08
+137,SEN-1029,2026-02-06,Friday,16,Tech Park Gate,Business,Southbound,4,145,39.74,Cloudy,23.57,1.25,66,0,0,0,25.23,21.72,23.04
+138,SEN-1030,2026-02-06,Friday,17,Ring Road North,Arterial,Eastbound,4,335,28.8,Rain,32.37,9.32,73,1,0,0,84.92,35.24,74.64
+139,SEN-1031,2026-02-06,Friday,18,University Circle,Institutional,Southbound,3,254,28.78,Clear,36.76,0.0,74,0,0,0,60.73,27.3,46.34
+140,SEN-1032,2026-02-06,Friday,19,Tech Park Gate,Business,Northbound,4,291,34.62,Cloudy,24.15,0.9,72,0,0,0,47.82,28.08,43.02
+141,SEN-1033,2026-02-06,Friday,20,Tech Park Gate,Business,Westbound,4,153,46.63,Clear,36.42,0.0,66,0,0,0,19.97,24.12,20.94
+142,SEN-1034,2026-02-06,Friday,21,Airport Link,Expressway,Eastbound,6,234,66.67,Clear,25.37,0.0,66,0,0,0,27.74,21.46,21.35
+143,SEN-1035,2026-02-06,Friday,22,Market Junction,Commercial,Westbound,3,185,36.44,Clear,29.47,0.0,70,0,0,0,27.89,25.96,33.75
+144,SEN-1000,2026-02-06,Friday,23,Tech Park Gate,Business,Southbound,4,157,42.5,Clear,34.35,0.0,66,0,0,0,29.39,21.74,21.48
+145,SEN-1001,2026-02-07,Saturday,0,Ring Road North,Arterial,Westbound,4,30,50.81,Fog,29.97,0.75,61,0,0,0,14.2,18.54,18.51
+146,SEN-1002,2026-02-07,Saturday,1,Airport Link,Expressway,Westbound,6,115,64.62,Rain,18.42,7.68,63,0,0,0,9.63,27.17,20.09
+147,SEN-1003,2026-02-07,Saturday,2,Residential Avenue,Residential,Northbound,2,30,34.22,Clear,31.16,0.0,62,0,0,0,5.0,18.47,8.21
+148,SEN-1004,2026-02-07,Saturday,3,University Circle,Institutional,Southbound,3,30,39.85,Clear,29.69,0.0,61,0,0,0,12.77,16.38,5.47
+149,SEN-1005,2026-02-07,Saturday,4,Market Junction,Commercial,Northbound,3,30,39.61,Clear,22.42,0.0,61,0,0,0,5.81,19.72,5.47
+150,SEN-1006,2026-02-07,Saturday,5,Ring Road North,Arterial,Eastbound,4,73,55.23,Cloudy,20.48,0.33,63,0,0,0,5.0,22.85,13.19
+151,SEN-1007,2026-02-07,Saturday,6,Market Junction,Commercial,Eastbound,3,85,39.6,Clear,30.46,0.0,64,0,0,0,16.38,19.36,15.51
+152,SEN-1008,2026-02-07,Saturday,7,Market Junction,Commercial,Southbound,3,200,33.16,Clear,30.96,0.0,71,0,0,0,37.61,22.46,36.49
+153,SEN-1009,2026-02-07,Saturday,8,Airport Link,Expressway,Westbound,6,322,65.1,Clear,36.51,0.0,68,0,0,0,42.2,24.99,29.38
+154,SEN-1010,2026-02-07,Saturday,9,Tech Park Gate,Business,Eastbound,4,303,34.48,Fog,23.77,0.13,72,0,0,0,70.07,31.77,55.86
+155,SEN-1011,2026-02-07,Saturday,10,Ring Road North,Arterial,Northbound,4,177,43.72,Heavy Rain,18.47,29.2,67,0,0,0,59.62,22.17,45.02
+156,SEN-1012,2026-02-07,Saturday,11,Tech Park Gate,Business,Northbound,4,106,42.93,Clear,36.61,0.0,64,0,0,0,28.35,22.13,14.51
+157,SEN-1013,2026-02-07,Saturday,12,University Circle,Institutional,Northbound,3,74,38.1,Clear,18.18,0.0,64,0,0,0,32.84,18.38,13.5
+158,SEN-1014,2026-02-07,Saturday,13,Airport Link,Expressway,Southbound,6,209,67.84,Clear,20.49,0.0,65,0,0,0,25.07,23.65,19.07
+159,SEN-1015,2026-02-07,Saturday,14,Residential Avenue,Residential,Northbound,2,30,26.12,Rain,21.63,3.11,62,0,0,0,28.59,23.56,17.81
+160,SEN-1016,2026-02-07,Saturday,15,Ring Road North,Arterial,Northbound,4,152,56.2,Clear,21.62,0.0,66,0,0,0,24.25,23.0,20.8
+161,SEN-1017,2026-02-07,Saturday,16,Airport Link,Expressway,Eastbound,6,237,58.45,Fog,18.61,1.27,66,0,0,0,31.72,28.72,36.02
+162,SEN-1018,2026-02-07,Saturday,17,Market Junction,Commercial,Westbound,3,322,29.88,Cloudy,23.71,1.28,77,0,0,0,65.22,28.84,61.95
+163,SEN-1019,2026-02-07,Saturday,18,Tech Park Gate,Business,Westbound,4,322,34.36,Cloudy,20.72,0.12,73,0,1,0,54.68,32.67,55.26
+164,SEN-1020,2026-02-07,Saturday,19,Tech Park Gate,Business,Eastbound,4,323,26.58,Rain,35.89,10.89,73,0,1,0,75.93,29.83,61.8
+165,SEN-1021,2026-02-07,Saturday,20,University Circle,Institutional,Westbound,3,93,29.27,Cloudy,29.37,0.03,65,0,0,0,8.74,26.38,20.17
+166,SEN-1022,2026-02-07,Saturday,21,Market Junction,Commercial,Northbound,3,117,33.58,Rain,23.42,11.38,66,0,0,0,38.76,25.5,30.95
+167,SEN-1023,2026-02-07,Saturday,22,Market Junction,Commercial,Westbound,3,91,23.64,Rain,20.59,7.11,65,0,1,0,35.34,22.96,34.2
+168,SEN-1024,2026-02-07,Saturday,23,Airport Link,Expressway,Eastbound,6,194,60.33,Fog,28.17,0.03,65,0,0,0,35.67,25.59,32.1
+169,SEN-1025,2026-02-08,Sunday,0,Market Junction,Commercial,Southbound,3,30,40.79,Cloudy,19.72,0.82,61,0,0,0,12.08,18.19,8.67
+170,SEN-1026,2026-02-08,Sunday,1,Tech Park Gate,Business,Westbound,4,61,49.44,Cloudy,37.42,1.24,62,0,0,0,11.87,20.27,11.55
+171,SEN-1027,2026-02-08,Sunday,2,University Circle,Institutional,Westbound,3,30,35.41,Clear,34.25,0.0,61,0,0,0,5.0,22.71,5.47
+172,SEN-1028,2026-02-08,Sunday,3,Residential Avenue,Residential,Eastbound,2,30,37.48,Cloudy,29.62,0.03,62,0,0,0,21.32,20.28,11.41
+173,SEN-1029,2026-02-08,Sunday,4,University Circle,Institutional,Northbound,3,30,37.28,Cloudy,29.58,0.95,61,0,0,0,15.34,19.42,8.67
+174,SEN-1030,2026-02-08,Sunday,5,Market Junction,Commercial,Westbound,3,33,41.05,Clear,36.39,0.0,61,0,0,0,15.52,20.6,6.02
+175,SEN-1031,2026-02-08,Sunday,6,Market Junction,Commercial,Northbound,3,133,36.89,Clear,25.94,0.0,67,0,0,0,25.53,24.55,24.27
+176,SEN-1032,2026-02-08,Sunday,7,Tech Park Gate,Business,Northbound,4,290,42.58,Clear,18.39,0.0,72,0,0,0,49.82,25.34,39.68
+177,SEN-1033,2026-02-08,Sunday,8,Airport Link,Expressway,Eastbound,6,337,59.42,Cloudy,34.43,1.13,69,0,0,0,40.24,29.27,33.94
+178,SEN-1034,2026-02-08,Sunday,9,Market Junction,Commercial,Westbound,3,221,34.96,Clear,32.87,0.0,72,0,0,0,29.03,27.98,40.32
+179,SEN-1035,2026-02-08,Sunday,10,Airport Link,Expressway,Eastbound,6,219,66.61,Cloudy,28.14,1.15,66,0,0,0,24.87,21.71,23.18
+180,SEN-1000,2026-02-08,Sunday,11,Airport Link,Expressway,Northbound,6,225,67.88,Cloudy,34.24,1.39,66,0,0,0,25.14,22.51,23.73
+181,SEN-1001,2026-02-08,Sunday,12,Residential Avenue,Residential,Westbound,2,76,31.02,Clear,36.42,0.0,66,0,0,0,15.73,22.69,20.8
+182,SEN-1002,2026-02-08,Sunday,13,Tech Park Gate,Business,Eastbound,4,123,41.32,Cloudy,26.59,1.32,65,0,0,0,23.24,19.86,20.03
+183,SEN-1003,2026-02-08,Sunday,14,Market Junction,Commercial,Northbound,3,111,34.12,Cloudy,37.45,0.71,66,0,0,0,30.95,21.97,23.45
+184,SEN-1004,2026-02-08,Sunday,15,University Circle,Institutional,Eastbound,3,90,37.88,Cloudy,35.03,0.24,65,0,0,0,28.79,23.63,19.62
+185,SEN-1005,2026-02-08,Sunday,16,Ring Road North,Arterial,Westbound,4,155,45.87,Rain,26.51,2.66,66,0,0,0,32.81,24.48,30.81
+186,SEN-1006,2026-02-08,Sunday,17,University Circle,Institutional,Eastbound,3,246,22.11,Clear,32.14,0.0,73,0,0,0,48.37,26.51,44.88
+187,SEN-1007,2026-02-08,Sunday,18,Ring Road North,Arterial,Southbound,4,289,44.33,Rain,32.53,11.74,72,0,0,0,41.73,28.67,49.15
+188,SEN-1008,2026-02-08,Sunday,19,Airport Link,Expressway,Southbound,6,348,59.86,Cloudy,22.37,1.48,69,0,0,0,44.89,25.22,34.95
+189,SEN-1009,2026-02-08,Sunday,20,Airport Link,Expressway,Southbound,6,153,64.82,Clear,31.19,0.0,64,0,0,0,10.24,23.37,13.96
+190,SEN-1010,2026-02-08,Sunday,21,Airport Link,Expressway,Southbound,6,295,52.84,Fog,36.55,1.13,68,0,0,1,62.73,23.05,51.31
+191,SEN-1011,2026-02-08,Sunday,22,Residential Avenue,Residential,Southbound,2,62,25.01,Rain,27.75,2.29,65,0,0,0,25.31,26.24,26.57
+192,SEN-1012,2026-02-08,Sunday,23,Residential Avenue,Residential,Westbound,2,69,30.48,Clear,21.34,0.0,65,0,0,0,32.35,20.12,18.88
+193,SEN-1013,2026-02-09,Monday,0,University Circle,Institutional,Southbound,3,30,36.0,Clear,25.93,0.0,61,0,0,0,11.94,14.98,5.47
+194,SEN-1014,2026-02-09,Monday,1,Residential Avenue,Residential,Eastbound,2,30,38.11,Clear,35.65,0.0,62,0,0,0,17.07,16.39,8.21
+195,SEN-1015,2026-02-09,Monday,2,Residential Avenue,Residential,Eastbound,2,30,33.23,Cloudy,33.44,0.84,62,0,0,0,10.33,18.73,11.41
+196,SEN-1016,2026-02-09,Monday,3,Airport Link,Expressway,Westbound,6,184,69.34,Rain,25.05,4.86,65,0,0,0,34.75,20.79,26.39
+197,SEN-1017,2026-02-09,Monday,4,Residential Avenue,Residential,Northbound,2,30,38.57,Clear,22.36,0.0,62,0,0,0,22.04,20.65,8.21
+198,SEN-1018,2026-02-09,Monday,5,Airport Link,Expressway,Southbound,6,200,70.27,Clear,31.57,0.0,65,0,0,0,28.53,20.31,18.25
+199,SEN-1019,2026-02-09,Monday,6,Market Junction,Commercial,Northbound,3,171,28.94,Rain,27.36,2.21,69,0,0,0,40.86,25.1,40.8
+200,SEN-1020,2026-02-09,Monday,7,University Circle,Institutional,Northbound,3,292,24.59,Rain,34.97,3.76,76,0,0,0,69.68,31.75,62.88
+201,SEN-1021,2026-02-09,Monday,8,Airport Link,Expressway,Southbound,6,401,53.51,Heavy Rain,22.8,17.76,71,0,0,0,56.31,31.14,57.38
+202,SEN-1022,2026-02-09,Monday,9,Residential Avenue,Residential,Southbound,2,228,24.04,Rain,29.32,11.01,79,0,0,0,67.37,35.45,72.0
+203,SEN-1023,2026-02-09,Monday,10,Residential Avenue,Residential,Eastbound,2,108,19.19,Cloudy,32.26,0.97,69,0,1,0,43.8,27.88,40.76
+204,SEN-1024,2026-02-09,Monday,11,University Circle,Institutional,Eastbound,3,85,34.2,Cloudy,26.26,1.37,64,0,0,0,29.71,17.9,18.71
+205,SEN-1025,2026-02-09,Monday,12,Market Junction,Commercial,Westbound,3,231,29.46,Clear,27.17,0.0,72,0,0,0,36.51,25.64,42.15
+206,SEN-1026,2026-02-09,Monday,13,Tech Park Gate,Business,Southbound,4,125,42.97,Clear,23.8,0.0,65,0,0,0,26.42,22.13,17.11
+207,SEN-1027,2026-02-09,Monday,14,Airport Link,Expressway,Eastbound,6,253,71.7,Clear,33.3,0.0,67,0,0,0,32.75,21.7,23.08
+208,SEN-1028,2026-02-09,Monday,15,Residential Avenue,Residential,Westbound,2,69,26.4,Cloudy,35.66,1.02,65,0,0,0,26.13,23.43,22.08
+209,SEN-1029,2026-02-09,Monday,16,Residential Avenue,Residential,Eastbound,2,194,25.9,Clear,25.56,0.0,76,0,0,1,72.67,27.55,63.09
+210,SEN-1030,2026-02-09,Monday,17,Ring Road North,Arterial,Eastbound,4,336,51.33,Clear,24.18,0.0,74,0,0,0,42.0,27.51,45.98
+211,SEN-1031,2026-02-09,Monday,18,Airport Link,Expressway,Eastbound,6,375,61.49,Clear,24.94,0.0,70,0,0,0,44.88,24.43,34.21
+212,SEN-1032,2026-02-09,Monday,19,Market Junction,Commercial,Southbound,3,311,30.27,Clear,29.72,0.0,77,0,0,0,68.22,26.19,56.74
+213,SEN-1033,2026-02-09,Monday,20,Tech Park Gate,Business,Westbound,4,163,30.02,Clear,27.04,0.0,66,1,0,0,58.38,30.0,41.51
+214,SEN-1034,2026-02-09,Monday,21,Airport Link,Expressway,Southbound,6,236,69.22,Clear,35.87,0.0,66,0,0,0,11.99,22.09,21.53
+215,SEN-1035,2026-02-09,Monday,22,Market Junction,Commercial,Northbound,3,176,32.28,Cloudy,33.35,1.23,69,0,0,0,38.02,24.69,35.31
+216,SEN-1000,2026-02-09,Monday,23,Ring Road North,Arterial,Northbound,4,180,55.78,Clear,30.56,0.0,67,0,0,0,34.64,22.4,24.63
+217,SEN-1001,2026-02-10,Tuesday,0,University Circle,Institutional,Westbound,3,34,33.9,Cloudy,30.19,1.17,61,0,0,0,27.52,20.52,9.4
+218,SEN-1002,2026-02-10,Tuesday,1,Airport Link,Expressway,Eastbound,6,145,65.26,Cloudy,20.64,0.72,64,0,0,0,22.78,23.21,16.43
+219,SEN-1003,2026-02-10,Tuesday,2,Tech Park Gate,Business,Southbound,4,128,41.26,Rain,36.27,11.99,65,0,0,0,23.95,26.38,27.12
+220,SEN-1004,2026-02-10,Tuesday,3,University Circle,Institutional,Northbound,3,30,31.67,Cloudy,22.19,1.48,61,0,0,0,5.0,19.72,8.67
+221,SEN-1005,2026-02-10,Tuesday,4,University Circle,Institutional,Westbound,3,40,31.67,Cloudy,26.16,1.2,62,0,0,0,16.15,18.94,10.5
+222,SEN-1006,2026-02-10,Tuesday,5,Airport Link,Expressway,Northbound,6,172,62.16,Rain,25.74,2.49,64,0,0,0,19.86,23.11,25.29
+223,SEN-1007,2026-02-10,Tuesday,6,Airport Link,Expressway,Eastbound,6,265,65.4,Cloudy,37.54,0.78,67,0,0,0,40.8,23.35,27.38
+224,SEN-1008,2026-02-10,Tuesday,7,Ring Road North,Arterial,Westbound,4,297,49.48,Clear,25.52,0.0,72,0,0,0,51.88,26.85,40.64
+225,SEN-1009,2026-02-10,Tuesday,8,Ring Road North,Arterial,Eastbound,4,385,33.46,Heavy Rain,19.16,26.84,76,0,0,0,76.57,30.91,73.48
+226,SEN-1010,2026-02-10,Tuesday,9,Market Junction,Commercial,Southbound,3,284,33.77,Clear,31.69,0.0,75,0,0,0,51.11,27.32,51.82
+227,SEN-1011,2026-02-10,Tuesday,10,Airport Link,Expressway,Southbound,6,280,60.13,Cloudy,18.48,0.27,67,0,0,0,34.37,19.35,28.74
+228,SEN-1012,2026-02-10,Tuesday,11,Market Junction,Commercial,Northbound,3,212,24.64,Rain,24.84,2.98,71,0,0,0,48.37,29.99,48.28
+229,SEN-1013,2026-02-10,Tuesday,12,Ring Road North,Arterial,Northbound,4,207,41.83,Rain,27.49,6.39,68,0,1,0,53.6,28.21,45.93
+230,SEN-1014,2026-02-10,Tuesday,13,Residential Avenue,Residential,Northbound,2,146,27.52,Rain,37.71,5.52,72,0,0,0,55.77,30.4,49.56
+231,SEN-1015,2026-02-10,Tuesday,14,Tech Park Gate,Business,Westbound,4,187,39.43,Cloudy,33.32,1.07,67,0,0,0,23.42,20.97,28.79
+232,SEN-1016,2026-02-10,Tuesday,15,Residential Avenue,Residential,Westbound,2,87,27.17,Clear,23.79,0.0,67,0,0,0,33.36,24.51,23.81
+233,SEN-1017,2026-02-10,Tuesday,16,Market Junction,Commercial,Northbound,3,156,28.5,Rain,34.46,4.27,68,0,0,0,48.2,25.99,38.06
+234,SEN-1018,2026-02-10,Tuesday,17,Ring Road North,Arterial,Northbound,4,353,41.8,Rain,21.32,2.88,74,0,0,0,52.77,29.79,57.91
+235,SEN-1019,2026-02-10,Tuesday,18,Airport Link,Expressway,Southbound,6,405,52.58,Rain,31.87,7.86,71,0,0,0,52.85,22.91,46.55
+236,SEN-1020,2026-02-10,Tuesday,19,University Circle,Institutional,Eastbound,3,228,30.79,Clear,26.1,0.0,72,0,0,0,40.04,24.37,41.6
+237,SEN-1021,2026-02-10,Tuesday,20,Ring Road North,Arterial,Eastbound,4,185,49.48,Rain,18.94,6.37,67,0,0,0,50.0,23.14,34.92
+238,SEN-1022,2026-02-10,Tuesday,21,Airport Link,Expressway,Westbound,6,288,62.89,Clear,23.48,0.0,68,0,0,0,27.74,22.89,26.27
+239,SEN-1023,2026-02-10,Tuesday,22,Airport Link,Expressway,Westbound,6,246,65.31,Cloudy,27.0,1.38,66,0,0,0,36.07,24.15,25.64
+240,SEN-1024,2026-02-10,Tuesday,23,Ring Road North,Arterial,Southbound,4,205,48.64,Rain,28.32,9.42,68,0,0,0,48.84,21.89,37.65
+241,SEN-1025,2026-02-11,Wednesday,0,Airport Link,Expressway,Westbound,6,183,68.68,Cloudy,21.19,0.54,65,0,0,0,26.86,23.91,19.89
+242,SEN-1026,2026-02-11,Wednesday,1,Ring Road North,Arterial,Southbound,4,59,57.7,Clear,24.97,0.0,62,0,0,0,13.8,19.18,8.07
+243,SEN-1027,2026-02-11,Wednesday,2,University Circle,Institutional,Eastbound,3,53,37.26,Cloudy,25.84,0.11,62,0,0,0,17.88,23.38,12.87
+244,SEN-1028,2026-02-11,Wednesday,3,Tech Park Gate,Business,Southbound,4,100,41.82,Cloudy,30.45,1.07,64,0,0,0,25.63,21.29,16.88
+245,SEN-1029,2026-02-11,Wednesday,4,University Circle,Institutional,Southbound,3,50,36.71,Clear,32.62,0.0,62,0,0,0,5.0,22.05,9.12
+246,SEN-1030,2026-02-11,Wednesday,5,Market Junction,Commercial,Northbound,3,77,27.51,Clear,18.79,0.0,64,0,1,0,16.18,21.05,22.05
+247,SEN-1031,2026-02-11,Wednesday,6,Ring Road North,Arterial,Northbound,4,178,56.86,Clear,33.85,0.0,67,0,0,0,29.28,20.5,24.36
+248,SEN-1032,2026-02-11,Wednesday,7,University Circle,Institutional,Westbound,3,274,10.02,Heavy Rain,33.81,20.32,75,0,0,0,67.93,35.89,70.79
+249,SEN-1033,2026-02-11,Wednesday,8,Residential Avenue,Residential,Southbound,2,199,20.88,Clear,35.85,0.0,76,0,0,0,73.7,28.61,54.46
+250,SEN-1034,2026-02-11,Wednesday,9,Airport Link,Expressway,Southbound,6,405,62.77,Cloudy,26.48,0.64,71,0,0,0,49.58,25.64,40.15
+251,SEN-1035,2026-02-11,Wednesday,10,Airport Link,Expressway,Westbound,6,287,66.77,Clear,22.12,0.0,67,0,0,0,29.26,21.4,26.18
+252,SEN-1000,2026-02-11,Wednesday,11,Ring Road North,Arterial,Southbound,4,175,54.0,Cloudy,30.99,1.42,67,0,0,0,23.99,26.23,27.15
+253,SEN-1001,2026-02-11,Wednesday,12,Market Junction,Commercial,Eastbound,3,175,29.69,Rain,23.17,5.9,69,0,0,0,44.19,26.58,41.53
+254,SEN-1002,2026-02-11,Wednesday,13,Residential Avenue,Residential,Northbound,2,45,37.99,Clear,37.13,0.0,63,0,0,0,10.81,20.25,12.32
+255,SEN-1003,2026-02-11,Wednesday,14,Ring Road North,Arterial,Northbound,4,193,44.81,Rain,19.51,2.8,68,0,0,0,29.89,23.5,36.01
+256,SEN-1004,2026-02-11,Wednesday,15,Airport Link,Expressway,Northbound,6,225,51.66,Clear,21.19,0.0,66,1,0,0,49.27,27.09,39.73
+257,SEN-1005,2026-02-11,Wednesday,16,Residential Avenue,Residential,Northbound,2,142,20.33,Rain,30.7,7.1,71,0,0,0,46.22,28.3,48.46
+258,SEN-1006,2026-02-11,Wednesday,17,Ring Road North,Arterial,Westbound,4,409,35.67,Heavy Rain,32.43,19.04,77,0,0,0,64.69,29.96,76.77
+259,SEN-1007,2026-02-11,Wednesday,18,Ring Road North,Arterial,Westbound,4,347,50.66,Clear,18.7,0.0,74,0,0,0,43.35,28.58,47.48
+260,SEN-1008,2026-02-11,Wednesday,19,Residential Avenue,Residential,Northbound,2,248,9.41,Clear,21.78,0.0,80,1,0,0,100.0,36.06,87.07
+261,SEN-1009,2026-02-11,Wednesday,20,Market Junction,Commercial,Northbound,3,151,38.63,Clear,30.58,0.0,68,0,0,0,29.55,20.22,27.55
+262,SEN-1010,2026-02-11,Wednesday,21,Ring Road North,Arterial,Westbound,4,264,55.48,Clear,28.87,0.0,71,0,0,1,54.75,20.93,46.13
+263,SEN-1011,2026-02-11,Wednesday,22,University Circle,Institutional,Northbound,3,147,26.3,Clear,35.13,0.0,68,0,1,0,39.15,23.24,34.82
+264,SEN-1012,2026-02-11,Wednesday,23,Airport Link,Expressway,Eastbound,6,244,59.6,Rain,28.21,7.37,66,0,0,0,54.94,20.58,31.86
+265,SEN-1013,2026-02-12,Thursday,0,Tech Park Gate,Business,Northbound,4,72,43.51,Rain,21.8,7.74,63,0,0,0,22.25,18.32,19.45
+266,SEN-1014,2026-02-12,Thursday,1,Ring Road North,Arterial,Westbound,4,98,57.83,Clear,27.71,0.0,64,0,0,0,25.71,17.21,13.41
+267,SEN-1015,2026-02-12,Thursday,2,University Circle,Institutional,Westbound,3,55,40.28,Clear,35.59,0.0,63,0,0,0,20.78,23.0,10.04
+268,SEN-1016,2026-02-12,Thursday,3,Residential Avenue,Residential,Southbound,2,30,38.63,Clear,22.65,0.0,62,0,0,0,20.19,18.12,8.21
+269,SEN-1017,2026-02-12,Thursday,4,Residential Avenue,Residential,Northbound,2,30,31.53,Clear,22.6,0.0,62,0,0,0,18.0,19.42,8.21
+270,SEN-1018,2026-02-12,Thursday,5,Tech Park Gate,Business,Westbound,4,90,47.26,Clear,23.52,0.0,63,0,0,0,17.59,21.79,12.32
+271,SEN-1019,2026-02-12,Thursday,6,Ring Road North,Arterial,Eastbound,4,165,50.84,Cloudy,37.6,1.39,66,0,0,0,36.3,26.2,25.78
+272,SEN-1020,2026-02-12,Thursday,7,Market Junction,Commercial,Eastbound,3,292,35.0,Clear,36.2,0.0,76,0,0,0,64.28,28.14,53.28
+273,SEN-1021,2026-02-12,Thursday,8,University Circle,Institutional,Westbound,3,330,14.32,Rain,29.69,8.75,78,0,0,0,78.39,32.78,69.81
+274,SEN-1022,2026-02-12,Thursday,9,Tech Park Gate,Business,Southbound,4,341,39.04,Clear,18.83,0.0,74,0,0,0,53.74,27.92,46.66
+275,SEN-1023,2026-02-12,Thursday,10,University Circle,Institutional,Northbound,3,110,38.75,Clear,28.92,0.0,66,0,0,0,29.82,20.89,20.07
+276,SEN-1024,2026-02-12,Thursday,11,Tech Park Gate,Business,Eastbound,4,164,43.72,Cloudy,25.32,1.46,66,0,0,0,24.48,23.45,25.64
+277,SEN-1025,2026-02-12,Thursday,12,Tech Park Gate,Business,Westbound,4,158,31.04,Clear,22.62,0.0,66,0,1,0,29.94,25.13,29.62
+278,SEN-1026,2026-02-12,Thursday,13,University Circle,Institutional,Westbound,3,96,29.9,Clear,33.16,0.0,65,0,0,0,25.08,25.56,17.52
+279,SEN-1027,2026-02-12,Thursday,14,Ring Road North,Arterial,Northbound,4,190,50.2,Cloudy,23.94,0.64,67,0,0,0,28.57,23.16,29.2
+280,SEN-1028,2026-02-12,Thursday,15,Market Junction,Commercial,Westbound,3,162,36.55,Cloudy,34.36,1.1,69,0,0,0,46.18,27.44,32.76
+281,SEN-1029,2026-02-12,Thursday,16,University Circle,Institutional,Southbound,3,137,18.35,Rain,28.88,7.35,67,0,0,0,36.69,26.8,34.6
+282,SEN-1030,2026-02-12,Thursday,17,Market Junction,Commercial,Southbound,3,327,22.94,Heavy Rain,26.37,15.13,78,0,0,0,82.25,35.97,80.46
+283,SEN-1031,2026-02-12,Thursday,18,Ring Road North,Arterial,Westbound,4,305,47.12,Clear,22.12,0.0,72,0,0,0,48.32,27.95,41.74
+284,SEN-1032,2026-02-12,Thursday,19,Ring Road North,Arterial,Eastbound,4,280,53.21,Clear,36.55,0.0,71,0,0,0,38.39,24.36,38.32
+285,SEN-1033,2026-02-12,Thursday,20,Ring Road North,Arterial,Westbound,4,215,37.64,Heavy Rain,27.9,28.69,68,0,0,0,59.52,26.48,50.22
+286,SEN-1034,2026-02-12,Thursday,21,Ring Road North,Arterial,Eastbound,4,207,49.89,Clear,19.09,0.0,68,0,0,0,31.24,24.6,28.33
+287,SEN-1035,2026-02-12,Thursday,22,Ring Road North,Arterial,Westbound,4,193,41.85,Heavy Rain,22.2,22.91,68,0,0,0,59.21,28.04,47.21
+288,SEN-1000,2026-02-12,Thursday,23,Airport Link,Expressway,Northbound,6,287,65.01,Cloudy,33.9,1.23,67,0,0,0,34.59,26.65,29.38
+289,SEN-1001,2026-02-13,Friday,0,Tech Park Gate,Business,Northbound,4,105,43.24,Clear,29.27,0.0,64,0,0,0,20.85,21.12,14.37
+290,SEN-1002,2026-02-13,Friday,1,University Circle,Institutional,Westbound,3,45,32.66,Fog,24.93,1.61,62,0,0,0,36.34,23.91,22.61
+291,SEN-1003,2026-02-13,Friday,2,Tech Park Gate,Business,Northbound,4,51,44.01,Clear,28.3,0.0,62,0,0,0,20.63,24.68,6.98
+292,SEN-1004,2026-02-13,Friday,3,Market Junction,Commercial,Southbound,3,88,31.02,Rain,33.97,5.17,64,0,0,0,22.45,21.35,25.66
+293,SEN-1005,2026-02-13,Friday,4,Airport Link,Expressway,Southbound,6,136,70.0,Cloudy,24.01,0.15,63,0,0,0,41.94,22.08,15.61
+294,SEN-1006,2026-02-13,Friday,5,Ring Road North,Arterial,Southbound,4,134,52.14,Clear,20.69,0.0,65,0,0,0,11.74,22.05,18.34
+295,SEN-1007,2026-02-13,Friday,6,University Circle,Institutional,Northbound,3,134,26.56,Fog,18.09,1.54,67,0,0,0,38.86,24.69,38.85
+296,SEN-1008,2026-02-13,Friday,7,Market Junction,Commercial,Eastbound,3,345,29.2,Cloudy,18.63,1.1,79,0,0,0,76.18,30.24,66.15
+297,SEN-1009,2026-02-13,Friday,8,University Circle,Institutional,Southbound,3,213,28.63,Clear,18.27,0.0,71,0,0,0,40.96,22.65,38.86
+298,SEN-1010,2026-02-13,Friday,9,Tech Park Gate,Business,Westbound,4,330,17.33,Rain,25.27,7.27,73,1,0,0,77.9,36.26,73.96
+299,SEN-1011,2026-02-13,Friday,10,Residential Avenue,Residential,Southbound,2,107,24.19,Rain,22.63,9.8,68,0,0,0,49.0,28.07,38.88
+300,SEN-1012,2026-02-13,Friday,11,Residential Avenue,Residential,Westbound,2,128,24.13,Fog,18.36,0.64,70,0,0,0,65.12,28.68,49.43
+301,SEN-1013,2026-02-13,Friday,12,Market Junction,Commercial,Eastbound,3,193,30.18,Rain,33.35,2.5,70,0,0,0,45.51,28.16,44.81
+302,SEN-1014,2026-02-13,Friday,13,Market Junction,Commercial,Westbound,3,120,39.23,Clear,26.7,0.0,66,0,0,0,25.98,24.12,21.89
+303,SEN-1015,2026-02-13,Friday,14,Ring Road North,Arterial,Westbound,4,171,52.89,Cloudy,33.48,0.11,67,0,0,0,18.24,22.13,26.6
+304,SEN-1016,2026-02-13,Friday,15,University Circle,Institutional,Eastbound,3,153,29.2,Clear,30.61,0.0,68,0,0,0,31.75,26.07,27.92
+305,SEN-1017,2026-02-13,Friday,16,University Circle,Institutional,Westbound,3,88,30.11,Clear,19.74,0.0,64,0,0,0,20.18,24.51,16.06
+306,SEN-1018,2026-02-13,Friday,17,Airport Link,Expressway,Westbound,6,413,66.57,Clear,36.53,0.0,71,0,0,0,38.63,19.18,37.68
+307,SEN-1019,2026-02-13,Friday,18,Tech Park Gate,Business,Eastbound,4,323,37.31,Clear,34.35,0.0,73,0,0,0,48.76,27.41,44.2
+308,SEN-1020,2026-02-13,Friday,19,Airport Link,Expressway,Southbound,6,477,57.58,Rain,26.44,10.46,73,0,0,1,76.93,23.52,63.12
+309,SEN-1021,2026-02-13,Friday,20,Residential Avenue,Residential,Westbound,2,111,13.12,Heavy Rain,25.32,17.66,69,0,0,0,44.95,28.97,51.18
+310,SEN-1022,2026-02-13,Friday,21,Residential Avenue,Residential,Southbound,2,102,22.97,Cloudy,36.76,0.01,68,0,0,0,25.76,22.53,31.12
+311,SEN-1023,2026-02-13,Friday,22,Ring Road North,Arterial,Southbound,4,252,38.91,Fog,21.05,0.61,70,0,0,0,50.45,29.33,48.88
+312,SEN-1024,2026-02-13,Friday,23,Ring Road North,Arterial,Southbound,4,223,25.76,Fog,34.23,0.75,69,1,0,0,65.03,33.16,64.12
+313,SEN-1025,2026-02-14,Saturday,0,University Circle,Institutional,Eastbound,3,30,35.82,Clear,32.07,0.0,61,0,0,0,14.19,16.74,5.47
+314,SEN-1026,2026-02-14,Saturday,1,Ring Road North,Arterial,Eastbound,4,65,52.19,Rain,19.22,7.22,62,0,0,0,31.74,16.96,18.49
+315,SEN-1027,2026-02-14,Saturday,2,University Circle,Institutional,Westbound,3,30,30.42,Cloudy,35.12,1.32,61,0,0,0,12.06,22.38,8.67
+316,SEN-1028,2026-02-14,Saturday,3,Market Junction,Commercial,Northbound,3,30,36.59,Cloudy,18.67,0.56,61,0,0,0,5.0,17.62,8.67
+317,SEN-1029,2026-02-14,Saturday,4,University Circle,Institutional,Westbound,3,30,28.28,Rain,32.56,2.08,61,0,0,0,12.54,17.58,15.07
+318,SEN-1030,2026-02-14,Saturday,5,Residential Avenue,Residential,Southbound,2,30,25.62,Rain,20.21,2.91,62,0,0,0,33.56,26.11,17.81
+319,SEN-1031,2026-02-14,Saturday,6,Ring Road North,Arterial,Northbound,4,101,49.45,Cloudy,27.38,1.04,64,0,0,0,13.73,22.37,17.02
+320,SEN-1032,2026-02-14,Saturday,7,University Circle,Institutional,Westbound,3,235,35.28,Clear,37.53,0.0,73,0,0,0,51.33,30.38,42.88
+321,SEN-1033,2026-02-14,Saturday,8,Tech Park Gate,Business,Southbound,4,246,38.03,Cloudy,30.18,1.18,70,0,0,0,45.62,24.47,36.86
+322,SEN-1034,2026-02-14,Saturday,9,Tech Park Gate,Business,Northbound,4,290,39.41,Clear,25.56,0.0,72,0,0,0,39.25,25.51,39.68
+323,SEN-1035,2026-02-14,Saturday,10,Ring Road North,Arterial,Southbound,4,161,36.74,Heavy Rain,20.46,27.44,66,0,0,0,56.61,26.21,42.83
+324,SEN-1000,2026-02-14,Saturday,11,Tech Park Gate,Business,Northbound,4,113,40.99,Rain,23.98,11.47,64,0,0,0,25.1,22.79,25.06
+325,SEN-1001,2026-02-14,Saturday,12,Airport Link,Expressway,Eastbound,6,202,66.35,Cloudy,22.5,0.96,65,0,0,0,17.57,23.0,21.63
+326,SEN-1002,2026-02-14,Saturday,13,Market Junction,Commercial,Northbound,3,151,21.41,Heavy Rain,20.83,21.68,68,0,0,0,54.12,26.11,48.35
+327,SEN-1003,2026-02-14,Saturday,14,Residential Avenue,Residential,Eastbound,2,30,8.0,Clear,36.54,0.0,62,1,1,0,53.34,33.0,35.41
+328,SEN-1004,2026-02-14,Saturday,15,University Circle,Institutional,Southbound,3,108,32.03,Cloudy,35.3,1.37,66,0,0,0,31.92,23.17,22.91
+329,SEN-1005,2026-02-14,Saturday,16,Tech Park Gate,Business,Westbound,4,175,39.8,Rain,33.63,4.04,67,0,0,0,25.22,24.7,33.55
+330,SEN-1006,2026-02-14,Saturday,17,Airport Link,Expressway,Northbound,6,313,49.0,Fog,28.58,0.13,68,0,1,0,46.14,29.38,50.95
+331,SEN-1007,2026-02-14,Saturday,18,University Circle,Institutional,Northbound,3,166,21.6,Clear,20.75,0.0,69,0,1,0,28.64,25.39,38.29
+332,SEN-1008,2026-02-14,Saturday,19,Tech Park Gate,Business,Westbound,4,264,43.4,Clear,26.64,0.0,71,0,0,0,24.84,26.06,36.13
+333,SEN-1009,2026-02-14,Saturday,20,Residential Avenue,Residential,Northbound,2,71,31.5,Cloudy,22.43,0.06,65,0,0,0,26.44,21.46,22.63
+334,SEN-1010,2026-02-14,Saturday,21,University Circle,Institutional,Southbound,3,55,37.9,Clear,34.96,0.0,63,0,0,0,22.93,20.69,10.04
+335,SEN-1011,2026-02-14,Saturday,22,Market Junction,Commercial,Eastbound,3,139,32.25,Clear,29.87,0.0,67,0,0,0,35.35,23.02,25.36
+336,SEN-1012,2026-02-14,Saturday,23,Residential Avenue,Residential,Eastbound,2,57,32.52,Clear,34.76,0.0,64,0,0,0,20.95,18.15,15.6
+337,SEN-1013,2026-02-15,Sunday,0,Airport Link,Expressway,Eastbound,6,162,66.44,Rain,30.44,2.72,64,0,0,0,40.39,22.43,24.38
+338,SEN-1014,2026-02-15,Sunday,1,Tech Park Gate,Business,Eastbound,4,56,41.34,Clear,36.54,0.0,62,0,0,0,14.75,20.85,7.66
+339,SEN-1015,2026-02-15,Sunday,2,Tech Park Gate,Business,Northbound,4,90,44.75,Cloudy,31.92,0.98,63,0,0,0,29.81,17.74,15.52
+340,SEN-1016,2026-02-15,Sunday,3,Ring Road North,Arterial,Northbound,4,38,36.85,Cloudy,18.6,1.4,61,1,0,0,21.14,23.83,27.6
+341,SEN-1017,2026-02-15,Sunday,4,Tech Park Gate,Business,Northbound,4,39,42.61,Clear,29.8,0.0,61,0,0,0,15.54,20.62,5.34
+342,SEN-1018,2026-02-15,Sunday,5,Market Junction,Commercial,Northbound,3,39,29.29,Fog,22.91,1.31,62,0,0,0,29.03,26.42,21.52
+343,SEN-1019,2026-02-15,Sunday,6,University Circle,Institutional,Eastbound,3,72,37.58,Clear,29.09,0.0,64,0,0,0,12.64,18.96,13.14
+344,SEN-1020,2026-02-15,Sunday,7,University Circle,Institutional,Eastbound,3,246,28.9,Cloudy,27.38,0.55,73,0,0,0,53.19,31.83,48.08
+345,SEN-1021,2026-02-15,Sunday,8,Residential Avenue,Residential,Northbound,2,203,26.76,Clear,25.85,0.0,76,0,0,0,51.4,31.18,55.56
+346,SEN-1022,2026-02-15,Sunday,9,Airport Link,Expressway,Northbound,6,342,69.17,Clear,22.43,0.0,69,0,0,0,35.59,22.69,31.2
+347,SEN-1023,2026-02-15,Sunday,10,Ring Road North,Arterial,Eastbound,4,163,54.54,Clear,34.51,0.0,66,0,0,0,26.4,22.35,22.31
+348,SEN-1024,2026-02-15,Sunday,11,Airport Link,Expressway,Southbound,6,148,72.2,Clear,31.94,0.0,64,0,0,0,25.47,21.87,13.5
+349,SEN-1025,2026-02-15,Sunday,12,Airport Link,Expressway,Southbound,6,191,61.19,Rain,28.18,7.43,65,0,1,0,34.55,26.33,35.02
+350,SEN-1026,2026-02-15,Sunday,13,Tech Park Gate,Business,Eastbound,4,161,37.97,Clear,21.87,0.0,66,0,0,0,15.17,22.52,22.03
+351,SEN-1027,2026-02-15,Sunday,14,Tech Park Gate,Business,Northbound,4,129,42.62,Cloudy,23.14,0.56,65,0,0,0,26.11,20.4,20.85
+352,SEN-1028,2026-02-15,Sunday,15,Airport Link,Expressway,Southbound,6,199,66.73,Rain,19.78,8.79,65,0,0,0,34.11,22.23,27.75
+353,SEN-1029,2026-02-15,Sunday,16,Residential Avenue,Residential,Westbound,2,67,13.5,Cloudy,19.1,0.62,65,1,0,0,52.45,27.35,40.74
+354,SEN-1030,2026-02-15,Sunday,17,Tech Park Gate,Business,Southbound,4,277,41.64,Clear,26.19,0.0,71,0,0,0,33.63,26.64,37.91
+355,SEN-1031,2026-02-15,Sunday,18,Market Junction,Commercial,Westbound,3,259,36.77,Cloudy,22.02,1.14,74,0,0,0,58.93,29.73,50.46
+356,SEN-1032,2026-02-15,Sunday,19,Market Junction,Commercial,Southbound,3,302,27.65,Clear,23.55,0.0,76,0,0,0,58.03,28.68,55.1
+357,SEN-1033,2026-02-15,Sunday,20,Tech Park Gate,Business,Westbound,4,180,40.56,Clear,32.18,0.0,67,0,0,1,32.77,25.37,34.63
+358,SEN-1034,2026-02-15,Sunday,21,Ring Road North,Arterial,Westbound,4,159,37.2,Heavy Rain,24.92,27.88,66,0,0,0,25.48,28.4,42.56
+359,SEN-1035,2026-02-15,Sunday,22,Airport Link,Expressway,Northbound,6,303,60.72,Cloudy,26.31,0.1,68,0,0,1,41.04,23.9,40.84
+360,SEN-1000,2026-02-15,Sunday,23,Airport Link,Expressway,Northbound,6,191,72.47,Clear,33.05,0.0,65,0,0,0,26.11,24.45,17.42
+361,SEN-1001,2026-02-16,Monday,0,Tech Park Gate,Business,Southbound,4,125,39.65,Clear,33.24,0.0,65,0,0,0,26.34,23.42,17.11
+362,SEN-1002,2026-02-16,Monday,1,Tech Park Gate,Business,Eastbound,4,133,38.32,Rain,18.16,2.6,65,0,0,0,30.7,23.75,27.8
+363,SEN-1003,2026-02-16,Monday,2,Market Junction,Commercial,Eastbound,3,114,30.28,Cloudy,32.91,1.23,66,0,0,0,24.17,18.75,24.0
+364,SEN-1004,2026-02-16,Monday,3,Market Junction,Commercial,Eastbound,3,108,25.79,Clear,32.75,0.0,66,0,1,0,33.53,22.81,27.71
+365,SEN-1005,2026-02-16,Monday,4,Market Junction,Commercial,Eastbound,3,100,16.18,Fog,21.05,0.91,65,0,1,0,43.05,26.18,40.65
+366,SEN-1006,2026-02-16,Monday,5,Market Junction,Commercial,Eastbound,3,62,28.62,Cloudy,24.28,1.2,63,0,1,0,21.3,22.25,22.51
+367,SEN-1007,2026-02-16,Monday,6,University Circle,Institutional,Eastbound,3,168,24.84,Rain,18.1,6.45,69,0,0,0,41.67,26.56,40.25
+368,SEN-1008,2026-02-16,Monday,7,Ring Road North,Arterial,Eastbound,4,350,44.64,Rain,25.49,9.02,74,0,0,0,57.08,24.13,57.49
+369,SEN-1009,2026-02-16,Monday,8,Ring Road North,Arterial,Southbound,4,368,34.09,Fog,33.47,0.66,75,0,0,0,63.38,29.79,64.76
+370,SEN-1010,2026-02-16,Monday,9,Market Junction,Commercial,Northbound,3,337,28.25,Rain,20.81,6.75,78,0,0,0,72.01,28.95,71.09
+371,SEN-1011,2026-02-16,Monday,10,Ring Road North,Arterial,Northbound,4,215,46.29,Fog,19.55,1.07,68,0,0,0,31.83,29.14,43.82
+372,SEN-1012,2026-02-16,Monday,11,University Circle,Institutional,Eastbound,3,142,32.8,Clear,30.14,0.0,67,0,0,0,26.5,21.4,25.91
+373,SEN-1013,2026-02-16,Monday,12,Market Junction,Commercial,Westbound,3,217,25.25,Rain,27.87,3.3,72,0,0,0,60.52,30.38,49.19
+374,SEN-1014,2026-02-16,Monday,13,Residential Avenue,Residential,Westbound,2,118,32.41,Clear,24.93,0.0,69,0,0,0,44.99,26.64,32.29
+375,SEN-1015,2026-02-16,Monday,14,Ring Road North,Arterial,Southbound,4,226,38.01,Heavy Rain,30.07,28.92,69,0,0,0,57.21,29.74,51.73
+376,SEN-1016,2026-02-16,Monday,15,Airport Link,Expressway,Eastbound,6,203,69.55,Clear,26.26,0.0,65,0,0,0,21.88,23.28,18.52
+377,SEN-1017,2026-02-16,Monday,16,Tech Park Gate,Business,Southbound,4,202,31.72,Heavy Rain,28.49,29.99,68,0,0,0,63.82,23.31,48.44
+378,SEN-1018,2026-02-16,Monday,17,Residential Avenue,Residential,Eastbound,2,298,15.26,Cloudy,37.32,0.83,84,0,0,0,91.01,37.36,84.76
+379,SEN-1019,2026-02-16,Monday,18,Residential Avenue,Residential,Southbound,2,269,18.48,Clear,22.07,0.0,82,0,0,0,91.44,32.32,73.62
+380,SEN-1020,2026-02-16,Monday,19,Market Junction,Commercial,Westbound,3,324,28.9,Cloudy,24.54,0.83,78,0,0,0,64.02,31.95,62.32
+381,SEN-1021,2026-02-16,Monday,20,University Circle,Institutional,Northbound,3,202,26.48,Rain,33.71,10.05,71,0,0,0,72.51,24.02,46.46
+382,SEN-1022,2026-02-16,Monday,21,Residential Avenue,Residential,Southbound,2,111,25.34,Cloudy,23.58,1.24,69,0,0,0,40.97,26.73,33.58
+383,SEN-1023,2026-02-16,Monday,22,Airport Link,Expressway,Southbound,6,289,63.73,Cloudy,21.74,1.36,68,0,0,0,29.43,20.28,29.56
+384,SEN-1024,2026-02-16,Monday,23,Ring Road North,Arterial,Westbound,4,233,50.09,Clear,28.77,0.0,69,0,0,0,32.68,28.64,31.88
+385,SEN-1025,2026-02-17,Tuesday,0,Tech Park Gate,Business,Westbound,4,74,36.5,Rain,21.64,7.86,63,0,0,0,30.68,20.9,19.73
+386,SEN-1026,2026-02-17,Tuesday,1,Tech Park Gate,Business,Eastbound,4,102,41.06,Clear,36.12,0.0,64,0,0,0,16.1,17.3,13.96
+387,SEN-1027,2026-02-17,Tuesday,2,Residential Avenue,Residential,Westbound,2,30,25.38,Clear,20.57,0.0,62,0,1,0,16.43,23.5,16.21
+388,SEN-1028,2026-02-17,Tuesday,3,Residential Avenue,Residential,Southbound,2,30,23.5,Cloudy,19.83,0.86,62,0,1,0,41.59,23.76,19.41
+389,SEN-1029,2026-02-17,Tuesday,4,Residential Avenue,Residential,Westbound,2,45,33.08,Clear,37.09,0.0,63,0,0,0,6.93,18.28,12.32
+390,SEN-1030,2026-02-17,Tuesday,5,Airport Link,Expressway,Southbound,6,162,64.62,Cloudy,22.08,0.37,64,0,0,0,32.63,25.9,17.98
+391,SEN-1031,2026-02-17,Tuesday,6,Market Junction,Commercial,Westbound,3,162,28.79,Clear,19.7,0.0,69,0,0,0,36.86,26.08,29.56
+392,SEN-1032,2026-02-17,Tuesday,7,Tech Park Gate,Business,Eastbound,4,337,37.86,Clear,23.07,0.0,74,0,0,0,36.8,24.57,46.12
+393,SEN-1033,2026-02-17,Tuesday,8,Residential Avenue,Residential,Southbound,2,228,10.82,Clear,28.38,0.0,79,0,1,0,67.1,31.77,70.4
+394,SEN-1034,2026-02-17,Tuesday,9,University Circle,Institutional,Eastbound,3,324,24.53,Clear,20.89,0.0,78,0,0,0,63.26,28.0,59.12
+395,SEN-1035,2026-02-17,Tuesday,10,Airport Link,Expressway,Eastbound,6,242,66.55,Clear,24.48,0.0,66,0,0,0,30.03,22.85,22.08
+396,SEN-1000,2026-02-17,Tuesday,11,Market Junction,Commercial,Northbound,3,129,42.34,Cloudy,24.14,0.08,67,0,0,0,29.07,27.37,26.74
+397,SEN-1001,2026-02-17,Tuesday,12,University Circle,Institutional,Westbound,3,151,29.64,Cloudy,21.81,0.55,68,0,0,0,26.43,24.96,30.75
+398,SEN-1002,2026-02-17,Tuesday,13,Ring Road North,Arterial,Southbound,4,162,55.22,Clear,24.37,0.0,66,0,0,0,26.62,23.81,22.17
+399,SEN-1003,2026-02-17,Tuesday,14,Tech Park Gate,Business,Northbound,4,194,35.86,Rain,37.87,6.88,68,0,1,0,42.62,27.48,44.15
+400,SEN-1004,2026-02-17,Tuesday,15,Airport Link,Expressway,Eastbound,6,235,68.49,Clear,24.29,0.0,66,0,0,0,17.27,23.19,21.44
+401,SEN-1005,2026-02-17,Tuesday,16,Market Junction,Commercial,Northbound,3,164,21.83,Heavy Rain,19.53,31.62,69,0,0,0,64.5,31.51,50.72
+402,SEN-1006,2026-02-17,Tuesday,17,Residential Avenue,Residential,Northbound,2,188,26.49,Clear,18.33,0.0,75,0,0,0,50.12,23.88,51.45
+403,SEN-1007,2026-02-17,Tuesday,18,Market Junction,Commercial,Northbound,3,320,22.36,Fog,31.65,1.57,77,0,0,0,71.47,32.03,72.79
+404,SEN-1008,2026-02-17,Tuesday,19,University Circle,Institutional,Northbound,3,231,33.68,Cloudy,36.1,1.2,72,0,0,0,44.5,25.24,45.35
+405,SEN-1009,2026-02-17,Tuesday,20,Market Junction,Commercial,Northbound,3,166,39.57,Clear,28.57,0.0,69,0,0,0,30.58,21.05,30.29
+406,SEN-1010,2026-02-17,Tuesday,21,University Circle,Institutional,Northbound,3,128,18.23,Clear,31.84,0.0,67,1,0,0,38.99,30.31,42.55
+407,SEN-1011,2026-02-17,Tuesday,22,University Circle,Institutional,Northbound,3,79,37.69,Clear,35.45,0.0,64,0,0,0,21.0,22.82,14.41
+408,SEN-1012,2026-02-17,Tuesday,23,Airport Link,Expressway,Southbound,6,269,68.29,Rain,27.05,7.44,67,0,0,0,37.05,27.18,34.14
+409,SEN-1013,2026-02-18,Wednesday,0,Tech Park Gate,Business,Northbound,4,66,44.14,Clear,21.4,0.0,62,0,0,0,7.39,22.84,9.03
+410,SEN-1014,2026-02-18,Wednesday,1,Ring Road North,Arterial,Southbound,4,98,59.84,Clear,24.53,0.0,64,0,0,0,15.04,19.02,13.41
+411,SEN-1015,2026-02-18,Wednesday,2,Tech Park Gate,Business,Westbound,4,92,42.91,Cloudy,28.92,0.5,63,0,0,0,49.19,21.53,15.79
+412,SEN-1016,2026-02-18,Wednesday,3,Tech Park Gate,Business,Westbound,4,109,44.7,Clear,28.98,0.0,64,0,0,0,28.73,20.51,14.92
+413,SEN-1017,2026-02-18,Wednesday,4,University Circle,Institutional,Northbound,3,30,30.95,Cloudy,30.96,0.01,61,0,0,0,7.99,18.72,8.67
+414,SEN-1018,2026-02-18,Wednesday,5,Ring Road North,Arterial,Westbound,4,139,54.35,Clear,32.66,0.0,65,0,0,0,38.37,16.49,19.02
+415,SEN-1019,2026-02-18,Wednesday,6,Ring Road North,Arterial,Eastbound,4,229,43.72,Cloudy,33.82,1.35,69,0,0,0,41.21,23.92,34.54
+416,SEN-1020,2026-02-18,Wednesday,7,University Circle,Institutional,Eastbound,3,322,8.0,Heavy Rain,27.41,25.55,77,0,1,0,89.68,36.46,87.55
+417,SEN-1021,2026-02-18,Wednesday,8,Ring Road North,Arterial,Eastbound,4,347,46.8,Clear,26.66,0.0,74,0,0,0,59.26,23.95,47.48
+418,SEN-1022,2026-02-18,Wednesday,9,Tech Park Gate,Business,Westbound,4,308,40.25,Clear,30.97,0.0,72,0,0,0,42.7,23.54,42.15
+419,SEN-1023,2026-02-18,Wednesday,10,Residential Avenue,Residential,Eastbound,2,95,28.56,Clear,36.44,0.0,67,0,0,0,29.66,27.93,26.0
+420,SEN-1024,2026-02-18,Wednesday,11,Market Junction,Commercial,Eastbound,3,182,35.21,Cloudy,22.1,0.36,70,0,0,0,36.8,26.34,36.41
+421,SEN-1025,2026-02-18,Wednesday,12,Residential Avenue,Residential,Eastbound,2,84,26.23,Rain,30.23,10.81,67,0,0,0,38.35,23.12,32.59
+422,SEN-1026,2026-02-18,Wednesday,13,Market Junction,Commercial,Northbound,3,146,36.33,Clear,22.57,0.0,68,0,0,0,37.77,22.98,26.64
+423,SEN-1027,2026-02-18,Wednesday,14,University Circle,Institutional,Eastbound,3,174,29.78,Rain,25.55,11.77,69,0,0,0,30.41,26.47,41.35
+424,SEN-1028,2026-02-18,Wednesday,15,Residential Avenue,Residential,Northbound,2,103,23.55,Cloudy,25.55,1.13,68,0,0,0,27.12,24.12,31.39
+425,SEN-1029,2026-02-18,Wednesday,16,Residential Avenue,Residential,Southbound,2,96,28.42,Cloudy,25.71,1.36,68,0,0,0,30.48,23.8,29.47
+426,SEN-1030,2026-02-18,Wednesday,17,University Circle,Institutional,Westbound,3,318,18.59,Rain,30.57,5.1,77,0,0,0,71.72,35.17,67.62
+427,SEN-1031,2026-02-18,Wednesday,18,Airport Link,Expressway,Westbound,6,394,57.15,Rain,19.57,10.67,70,0,0,0,53.16,27.98,45.54
+428,SEN-1032,2026-02-18,Wednesday,19,University Circle,Institutional,Eastbound,3,255,21.89,Fog,23.3,0.35,74,0,0,0,59.71,27.65,60.93
+429,SEN-1033,2026-02-18,Wednesday,20,University Circle,Institutional,Southbound,3,113,27.2,Cloudy,19.08,0.98,66,0,0,0,8.17,20.45,23.82
+430,SEN-1034,2026-02-18,Wednesday,21,Market Junction,Commercial,Westbound,3,149,39.3,Clear,30.54,0.0,68,0,0,0,31.72,25.07,27.19
+431,SEN-1035,2026-02-18,Wednesday,22,Tech Park Gate,Business,Eastbound,4,203,38.77,Rain,30.39,8.13,68,0,0,0,24.7,24.79,37.38
+432,SEN-1000,2026-02-18,Wednesday,23,Tech Park Gate,Business,Southbound,4,173,42.94,Rain,27.51,6.42,67,0,0,0,26.41,27.06,33.27
+433,SEN-1001,2026-02-19,Thursday,0,Tech Park Gate,Business,Eastbound,4,72,44.88,Clear,26.24,0.0,63,0,0,0,18.79,22.65,9.85
+434,SEN-1002,2026-02-19,Thursday,1,University Circle,Institutional,Southbound,3,30,41.67,Clear,26.07,0.0,61,0,0,0,5.5,17.33,5.47
+435,SEN-1003,2026-02-19,Thursday,2,Airport Link,Expressway,Westbound,6,156,59.2,Cloudy,35.66,1.16,64,0,1,0,46.78,21.28,25.43
+436,SEN-1004,2026-02-19,Thursday,3,Market Junction,Commercial,Eastbound,3,138,31.23,Rain,31.66,9.9,67,0,0,0,39.91,26.56,34.78
+437,SEN-1005,2026-02-19,Thursday,4,Residential Avenue,Residential,Southbound,2,33,33.47,Rain,28.08,8.53,62,0,0,0,21.68,22.53,18.63
+438,SEN-1006,2026-02-19,Thursday,5,Ring Road North,Arterial,Northbound,4,60,52.43,Heavy Rain,23.75,30.33,62,0,0,0,41.38,25.84,29.01
+439,SEN-1007,2026-02-19,Thursday,6,Residential Avenue,Residential,Northbound,2,115,29.45,Cloudy,23.85,1.45,69,0,0,0,18.2,25.09,34.67
+440,SEN-1008,2026-02-19,Thursday,7,Residential Avenue,Residential,Eastbound,2,267,19.11,Clear,27.54,0.0,82,0,0,0,71.97,32.14,73.07
+441,SEN-1009,2026-02-19,Thursday,8,Market Junction,Commercial,Northbound,3,383,27.06,Clear,22.75,0.0,81,0,0,0,69.21,28.33,69.88
+442,SEN-1010,2026-02-19,Thursday,9,Tech Park Gate,Business,Northbound,4,382,24.36,Cloudy,24.44,0.76,75,0,1,0,69.3,30.82,63.47
+443,SEN-1011,2026-02-19,Thursday,10,Residential Avenue,Residential,Southbound,2,86,26.19,Clear,28.49,0.0,67,0,0,0,29.26,20.74,23.54
+444,SEN-1012,2026-02-19,Thursday,11,Ring Road North,Arterial,Eastbound,4,225,48.01,Cloudy,23.62,1.06,69,0,0,0,28.93,22.65,33.99
+445,SEN-1013,2026-02-19,Thursday,12,Airport Link,Expressway,Westbound,6,274,66.69,Cloudy,28.6,0.72,67,0,0,0,44.57,22.38,28.2
+446,SEN-1014,2026-02-19,Thursday,13,University Circle,Institutional,Eastbound,3,141,30.74,Clear,20.4,0.0,67,0,0,0,33.67,22.32,25.73
+447,SEN-1015,2026-02-19,Thursday,14,Ring Road North,Arterial,Eastbound,4,253,55.12,Clear,37.38,0.0,70,0,0,0,42.36,26.32,34.62
+448,SEN-1016,2026-02-19,Thursday,15,Tech Park Gate,Business,Westbound,4,191,44.32,Clear,21.72,0.0,67,0,0,0,30.91,24.17,26.14
+449,SEN-1017,2026-02-19,Thursday,16,Ring Road North,Arterial,Westbound,4,195,46.94,Cloudy,26.39,0.89,68,0,0,0,31.99,20.16,29.88
+450,SEN-1018,2026-02-19,Thursday,17,Airport Link,Expressway,Southbound,6,394,61.8,Clear,31.3,0.0,70,0,0,0,30.63,25.92,35.94
+451,SEN-1019,2026-02-19,Thursday,18,University Circle,Institutional,Westbound,3,291,27.36,Clear,35.78,0.0,76,0,0,0,60.68,26.86,53.09
+452,SEN-1020,2026-02-19,Thursday,19,Airport Link,Expressway,Westbound,6,469,57.61,Cloudy,28.09,0.3,73,0,0,1,65.36,31.17,55.99
+453,SEN-1021,2026-02-19,Thursday,20,Tech Park Gate,Business,Westbound,4,121,43.82,Clear,33.47,0.0,65,0,0,0,17.45,22.03,16.56
+454,SEN-1022,2026-02-19,Thursday,21,Tech Park Gate,Business,Southbound,4,207,31.07,Heavy Rain,25.18,17.88,68,0,0,0,54.83,25.46,49.13
+455,SEN-1023,2026-02-19,Thursday,22,Residential Avenue,Residential,Eastbound,2,30,28.66,Cloudy,22.64,0.57,62,0,0,0,15.9,20.86,11.41
+456,SEN-1024,2026-02-19,Thursday,23,Residential Avenue,Residential,Northbound,2,69,32.19,Clear,36.75,0.0,65,0,0,0,26.31,22.64,18.88
+457,SEN-1025,2026-02-20,Friday,0,Airport Link,Expressway,Northbound,6,201,64.35,Cloudy,33.59,0.49,65,0,0,0,26.9,19.41,21.54
+458,SEN-1026,2026-02-20,Friday,1,Airport Link,Expressway,Westbound,6,164,69.93,Clear,36.07,0.0,64,0,0,0,14.11,17.95,14.96
+459,SEN-1027,2026-02-20,Friday,2,Airport Link,Expressway,Eastbound,6,164,68.97,Clear,20.01,0.0,64,0,0,0,19.2,23.93,14.96
+460,SEN-1028,2026-02-20,Friday,3,Airport Link,Expressway,Southbound,6,154,70.85,Clear,23.79,0.0,64,0,0,0,8.05,24.6,14.05
+461,SEN-1029,2026-02-20,Friday,4,Tech Park Gate,Business,Southbound,4,94,38.52,Cloudy,27.83,0.09,63,0,0,0,21.01,17.08,16.06
+462,SEN-1030,2026-02-20,Friday,5,Residential Avenue,Residential,Westbound,2,30,32.66,Rain,32.29,6.26,62,0,0,0,17.88,22.42,17.81
+463,SEN-1031,2026-02-20,Friday,6,Tech Park Gate,Business,Southbound,4,158,37.43,Cloudy,19.84,0.85,66,0,1,0,29.75,25.2,32.82
+464,SEN-1032,2026-02-20,Friday,7,Market Junction,Commercial,Westbound,3,276,12.53,Clear,27.93,0.0,75,1,1,0,74.13,32.83,77.56
+465,SEN-1033,2026-02-20,Friday,8,Airport Link,Expressway,Southbound,6,374,60.35,Rain,22.05,10.52,70,0,0,0,51.82,23.8,43.72
+466,SEN-1034,2026-02-20,Friday,9,University Circle,Institutional,Eastbound,3,243,31.19,Clear,29.42,0.0,73,0,0,0,48.75,20.5,44.34
+467,SEN-1035,2026-02-20,Friday,10,Market Junction,Commercial,Westbound,3,182,29.43,Cloudy,34.04,0.81,70,0,0,0,28.2,27.26,36.41
+468,SEN-1000,2026-02-20,Friday,11,Ring Road North,Arterial,Eastbound,4,146,61.62,Clear,23.9,0.0,66,0,0,0,38.07,25.66,19.98
+469,SEN-1001,2026-02-20,Friday,12,Market Junction,Commercial,Westbound,3,204,15.69,Heavy Rain,22.17,25.65,71,0,1,0,77.26,33.63,66.02
+470,SEN-1002,2026-02-20,Friday,13,University Circle,Institutional,Westbound,3,154,31.15,Clear,31.43,0.0,68,0,0,0,22.97,24.66,28.1
+471,SEN-1003,2026-02-20,Friday,14,Residential Avenue,Residential,Eastbound,2,122,15.03,Heavy Rain,24.88,26.29,70,0,0,0,54.57,28.59,54.19
+472,SEN-1004,2026-02-20,Friday,15,Market Junction,Commercial,Northbound,3,229,31.02,Rain,34.74,2.79,72,0,0,0,49.12,27.61,51.38
+473,SEN-1005,2026-02-20,Friday,16,Market Junction,Commercial,Eastbound,3,153,43.61,Clear,30.23,0.0,68,0,0,0,29.44,20.18,27.92
+474,SEN-1006,2026-02-20,Friday,17,Ring Road North,Arterial,Northbound,4,350,43.99,Rain,31.19,6.67,74,0,0,0,61.46,31.05,57.49
+475,SEN-1007,2026-02-20,Friday,18,University Circle,Institutional,Eastbound,3,245,24.47,Rain,18.42,8.05,73,0,0,0,57.02,29.7,54.3
+476,SEN-1008,2026-02-20,Friday,19,Tech Park Gate,Business,Southbound,4,331,38.94,Clear,18.22,0.0,73,0,0,0,51.05,30.75,45.29
+477,SEN-1009,2026-02-20,Friday,20,Tech Park Gate,Business,Southbound,4,189,42.99,Clear,24.36,0.0,67,0,0,0,26.4,23.56,25.86
+478,SEN-1010,2026-02-20,Friday,21,Residential Avenue,Residential,Southbound,2,127,24.89,Cloudy,32.56,0.19,70,0,0,0,39.52,25.8,37.96
+479,SEN-1011,2026-02-20,Friday,22,Market Junction,Commercial,Eastbound,3,158,28.51,Cloudy,19.27,0.83,68,0,0,0,32.48,25.32,32.03
+480,SEN-1012,2026-02-20,Friday,23,University Circle,Institutional,Eastbound,3,146,30.23,Rain,31.49,8.2,68,0,0,0,35.55,24.98,36.24
+481,SEN-1013,2026-02-21,Saturday,0,University Circle,Institutional,Northbound,3,30,36.39,Clear,21.74,0.0,61,0,0,0,7.74,16.52,5.47
+482,SEN-1014,2026-02-21,Saturday,1,Tech Park Gate,Business,Northbound,4,30,40.42,Fog,20.8,0.01,61,0,0,0,33.46,21.85,18.51
+483,SEN-1015,2026-02-21,Saturday,2,University Circle,Institutional,Westbound,3,30,38.33,Clear,35.5,0.0,61,0,0,0,10.4,20.02,5.47
+484,SEN-1016,2026-02-21,Saturday,3,Tech Park Gate,Business,Eastbound,4,131,40.44,Rain,32.86,5.45,65,0,0,0,22.89,21.77,27.53
+485,SEN-1017,2026-02-21,Saturday,4,Tech Park Gate,Business,Northbound,4,86,37.51,Rain,19.8,3.91,63,0,0,0,26.6,19.96,21.37
+486,SEN-1018,2026-02-21,Saturday,5,Ring Road North,Arterial,Northbound,4,54,57.0,Cloudy,26.63,1.33,62,0,0,0,5.0,20.78,10.59
+487,SEN-1019,2026-02-21,Saturday,6,Market Junction,Commercial,Westbound,3,123,33.16,Rain,32.51,3.07,66,0,0,0,24.22,21.76,32.04
+488,SEN-1020,2026-02-21,Saturday,7,Market Junction,Commercial,Southbound,3,212,33.66,Clear,31.77,0.0,71,0,0,0,40.15,23.84,38.68
+489,SEN-1021,2026-02-21,Saturday,8,University Circle,Institutional,Northbound,3,264,27.29,Cloudy,31.67,0.56,74,0,0,0,55.41,29.34,51.37
+490,SEN-1022,2026-02-21,Saturday,9,Market Junction,Commercial,Eastbound,3,264,25.82,Clear,21.55,0.0,74,0,0,0,46.64,24.05,48.17
+491,SEN-1023,2026-02-21,Saturday,10,Residential Avenue,Residential,Northbound,2,96,25.19,Rain,21.87,4.68,68,0,0,0,32.37,22.26,35.87
+492,SEN-1024,2026-02-21,Saturday,11,Airport Link,Expressway,Northbound,6,208,70.92,Clear,37.86,0.0,65,0,0,0,28.01,16.2,18.98
+493,SEN-1025,2026-02-21,Saturday,12,Residential Avenue,Residential,Northbound,2,76,28.86,Cloudy,22.38,1.16,66,0,0,0,46.04,22.71,24.0
+494,SEN-1026,2026-02-21,Saturday,13,Ring Road North,Arterial,Eastbound,4,155,49.57,Cloudy,22.26,0.94,66,0,0,0,41.89,22.52,24.41
+495,SEN-1027,2026-02-21,Saturday,14,Ring Road North,Arterial,Westbound,4,148,49.86,Clear,26.12,0.0,66,0,0,0,16.65,24.06,20.25
+496,SEN-1028,2026-02-21,Saturday,15,Market Junction,Commercial,Northbound,3,150,35.78,Cloudy,31.46,0.67,68,0,0,0,37.97,25.03,30.57
+497,SEN-1029,2026-02-21,Saturday,16,Airport Link,Expressway,Westbound,6,238,60.33,Rain,26.11,3.05,66,0,0,0,36.47,23.19,31.31
+498,SEN-1030,2026-02-21,Saturday,17,Market Junction,Commercial,Northbound,3,256,26.78,Cloudy,31.72,1.42,74,0,0,0,54.46,32.54,49.91
+499,SEN-1031,2026-02-21,Saturday,18,Ring Road North,Arterial,Westbound,4,340,39.51,Cloudy,30.11,1.49,74,0,1,0,65.29,26.25,57.73
+500,SEN-1032,2026-02-21,Saturday,19,Residential Avenue,Residential,Westbound,2,251,8.0,Fog,19.4,0.95,80,0,1,0,100.0,35.8,91.09
+501,SEN-1033,2026-02-21,Saturday,20,Market Junction,Commercial,Northbound,3,122,32.73,Clear,23.65,0.0,66,0,0,0,29.97,26.07,22.26
+502,SEN-1034,2026-02-21,Saturday,21,Tech Park Gate,Business,Southbound,4,105,50.38,Clear,36.54,0.0,64,0,0,0,10.02,23.42,14.37
+503,SEN-1035,2026-02-21,Saturday,22,Tech Park Gate,Business,Westbound,4,112,46.98,Clear,35.81,0.0,64,0,0,0,23.39,17.32,15.33
+504,SEN-1000,2026-02-21,Saturday,23,Ring Road North,Arterial,Southbound,4,177,10.25,Heavy Rain,18.19,20.81,67,1,1,0,80.62,35.05,72.22
+505,SEN-1001,2026-02-22,Sunday,0,University Circle,Institutional,Eastbound,3,30,23.21,Fog,24.48,1.56,61,0,0,0,29.26,22.94,19.87
+506,SEN-1002,2026-02-22,Sunday,1,Residential Avenue,Residential,Eastbound,2,30,35.56,Clear,27.2,0.0,62,0,0,0,17.55,18.75,8.21
+507,SEN-1003,2026-02-22,Sunday,2,University Circle,Institutional,Southbound,3,30,37.56,Clear,20.3,0.0,61,0,0,0,12.11,22.22,5.47
+508,SEN-1004,2026-02-22,Sunday,3,University Circle,Institutional,Southbound,3,30,34.06,Clear,31.62,0.0,61,0,0,0,15.2,19.27,5.47
+509,SEN-1005,2026-02-22,Sunday,4,Ring Road North,Arterial,Eastbound,4,54,59.77,Clear,30.17,0.0,62,0,0,0,11.48,14.89,7.39
+510,SEN-1006,2026-02-22,Sunday,5,University Circle,Institutional,Southbound,3,51,34.73,Clear,24.55,0.0,62,0,0,0,17.64,15.51,9.31
+511,SEN-1007,2026-02-22,Sunday,6,Residential Avenue,Residential,Westbound,2,75,8.0,Rain,37.01,3.94,66,1,0,0,56.94,28.71,49.33
+512,SEN-1008,2026-02-22,Sunday,7,Residential Avenue,Residential,Northbound,2,262,13.74,Rain,29.93,6.91,81,0,0,0,74.93,30.85,81.31
+513,SEN-1009,2026-02-22,Sunday,8,Market Junction,Commercial,Eastbound,3,235,31.07,Clear,30.98,0.0,73,0,0,0,46.52,26.47,42.88
+514,SEN-1010,2026-02-22,Sunday,9,Ring Road North,Arterial,Northbound,4,315,43.79,Clear,20.84,0.0,73,0,0,0,39.91,26.4,43.11
+515,SEN-1011,2026-02-22,Sunday,10,Ring Road North,Arterial,Southbound,4,136,50.23,Rain,36.76,3.02,65,0,0,0,31.03,24.95,28.21
+516,SEN-1012,2026-02-22,Sunday,11,Market Junction,Commercial,Eastbound,3,119,25.18,Rain,21.7,11.94,66,0,1,0,42.94,24.75,39.31
+517,SEN-1013,2026-02-22,Sunday,12,Residential Avenue,Residential,Westbound,2,81,27.32,Clear,25.28,0.0,66,0,1,0,35.53,24.65,30.17
+518,SEN-1014,2026-02-22,Sunday,13,Residential Avenue,Residential,Eastbound,2,59,37.34,Clear,36.11,0.0,64,0,0,0,8.19,22.07,16.15
+519,SEN-1015,2026-02-22,Sunday,14,Residential Avenue,Residential,Northbound,2,30,41.29,Clear,36.25,0.0,62,0,0,0,9.81,17.3,8.21
+520,SEN-1016,2026-02-22,Sunday,15,Ring Road North,Arterial,Westbound,4,143,44.6,Rain,26.19,3.86,65,0,0,0,31.79,23.89,29.17
+521,SEN-1017,2026-02-22,Sunday,16,Airport Link,Expressway,Northbound,6,165,69.52,Cloudy,21.71,0.39,64,0,0,0,27.29,24.55,18.25
+522,SEN-1018,2026-02-22,Sunday,17,Residential Avenue,Residential,Eastbound,2,231,18.58,Rain,32.55,5.36,79,0,0,0,70.11,35.14,72.82
+523,SEN-1019,2026-02-22,Sunday,18,Ring Road North,Arterial,Southbound,4,300,47.36,Cloudy,32.19,0.21,72,0,0,0,38.65,30.68,44.25
+524,SEN-1020,2026-02-22,Sunday,19,Airport Link,Expressway,Eastbound,6,324,61.13,Rain,24.1,3.56,69,0,0,0,44.36,25.38,39.16
+525,SEN-1021,2026-02-22,Sunday,20,Residential Avenue,Residential,Westbound,2,30,40.51,Clear,28.48,0.0,62,0,0,0,14.71,24.72,8.21
+526,SEN-1022,2026-02-22,Sunday,21,Airport Link,Expressway,Eastbound,6,199,64.17,Rain,20.17,7.62,65,0,0,0,28.58,19.3,27.75
+527,SEN-1023,2026-02-22,Sunday,22,Market Junction,Commercial,Northbound,3,207,35.88,Clear,35.1,0.0,71,0,0,1,44.93,28.67,47.77
+528,SEN-1024,2026-02-22,Sunday,23,Ring Road North,Arterial,Southbound,4,136,56.88,Clear,32.39,0.0,65,0,0,0,16.16,22.0,18.61
+529,SEN-1025,2026-02-23,Monday,0,Airport Link,Expressway,Westbound,6,194,68.51,Clear,30.04,0.0,65,0,0,0,20.35,23.64,17.7
+530,SEN-1026,2026-02-23,Monday,1,University Circle,Institutional,Eastbound,3,31,36.97,Clear,26.69,0.0,61,0,0,0,5.0,18.54,5.66
+531,SEN-1027,2026-02-23,Monday,2,Ring Road North,Arterial,Westbound,4,137,54.33,Clear,36.45,0.0,65,0,0,0,23.99,23.65,18.75
+532,SEN-1028,2026-02-23,Monday,3,Ring Road North,Arterial,Westbound,4,101,51.4,Clear,27.45,0.0,64,0,0,0,12.2,15.65,13.82
+533,SEN-1029,2026-02-23,Monday,4,Market Junction,Commercial,Southbound,3,71,40.54,Clear,24.22,0.0,63,0,0,0,13.96,21.36,12.95
+534,SEN-1030,2026-02-23,Monday,5,University Circle,Institutional,Eastbound,3,44,38.86,Clear,30.83,0.0,62,0,0,0,8.93,22.26,8.03
+535,SEN-1031,2026-02-23,Monday,6,Tech Park Gate,Business,Westbound,4,183,37.91,Fog,21.74,1.39,67,0,0,0,27.82,27.25,39.44
+536,SEN-1032,2026-02-23,Monday,7,Ring Road North,Arterial,Southbound,4,307,47.02,Clear,20.73,0.0,72,0,0,0,47.54,28.72,42.01
+537,SEN-1033,2026-02-23,Monday,8,Tech Park Gate,Business,Southbound,4,332,29.16,Cloudy,19.4,0.15,73,0,1,0,66.67,29.58,56.63
+538,SEN-1034,2026-02-23,Monday,9,Tech Park Gate,Business,Eastbound,4,325,42.51,Clear,32.37,0.0,73,0,0,0,42.84,23.21,44.47
+539,SEN-1035,2026-02-23,Monday,10,Airport Link,Expressway,Eastbound,6,231,65.5,Clear,18.03,0.0,66,0,0,0,12.84,23.13,21.07
+540,SEN-1000,2026-02-23,Monday,11,Ring Road North,Arterial,Southbound,4,185,44.42,Clear,31.83,0.0,67,0,0,0,33.82,24.03,25.32
+541,SEN-1001,2026-02-23,Monday,12,Residential Avenue,Residential,Northbound,2,119,28.83,Cloudy,36.63,1.42,69,0,0,0,26.53,26.5,35.77
+542,SEN-1002,2026-02-23,Monday,13,Tech Park Gate,Business,Westbound,4,177,35.03,Fog,31.6,0.13,67,0,0,0,37.72,22.78,38.62
+543,SEN-1003,2026-02-23,Monday,14,Ring Road North,Arterial,Eastbound,4,203,51.13,Cloudy,27.3,1.28,68,0,0,0,50.62,23.29,30.98
+544,SEN-1004,2026-02-23,Monday,15,University Circle,Institutional,Southbound,3,100,36.43,Clear,25.16,0.0,65,0,0,0,27.16,20.14,18.25
+545,SEN-1005,2026-02-23,Monday,16,Tech Park Gate,Business,Northbound,4,169,42.45,Clear,23.23,0.0,67,0,0,0,26.5,19.12,23.13
+546,SEN-1006,2026-02-23,Monday,17,Tech Park Gate,Business,Westbound,4,346,38.17,Cloudy,19.04,0.38,74,0,0,0,57.29,27.97,50.55
+547,SEN-1007,2026-02-23,Monday,18,Market Junction,Commercial,Northbound,3,280,32.06,Cloudy,18.91,0.29,75,0,0,0,66.4,29.66,54.29
+548,SEN-1008,2026-02-23,Monday,19,University Circle,Institutional,Northbound,3,298,22.92,Clear,26.11,0.0,76,0,0,0,54.62,30.51,54.37
+549,SEN-1009,2026-02-23,Monday,20,Airport Link,Expressway,Westbound,6,247,61.33,Rain,24.3,10.56,66,0,0,0,36.45,25.85,32.13
+550,SEN-1010,2026-02-23,Monday,21,Airport Link,Expressway,Southbound,6,234,69.85,Clear,32.12,0.0,66,0,0,0,15.51,18.24,21.35
+551,SEN-1011,2026-02-23,Monday,22,Tech Park Gate,Business,Southbound,4,188,43.6,Cloudy,30.57,1.17,67,0,0,0,32.24,22.02,28.93
+552,SEN-1012,2026-02-23,Monday,23,University Circle,Institutional,Eastbound,3,142,35.54,Clear,29.45,0.0,67,0,0,0,29.06,25.21,25.91
+553,SEN-1013,2026-02-24,Tuesday,0,Ring Road North,Arterial,Southbound,4,157,49.02,Clear,33.26,0.0,66,0,0,0,17.56,19.82,21.48
+554,SEN-1014,2026-02-24,Tuesday,1,Ring Road North,Arterial,Northbound,4,90,51.05,Cloudy,25.57,0.17,63,0,0,0,16.6,20.34,15.52
+555,SEN-1015,2026-02-24,Tuesday,2,Tech Park Gate,Business,Westbound,4,56,47.08,Clear,25.29,0.0,62,0,0,0,11.85,21.37,7.66
+556,SEN-1016,2026-02-24,Tuesday,3,Market Junction,Commercial,Westbound,3,130,8.07,Heavy Rain,19.48,15.29,67,1,0,0,70.63,26.37,63.72
+557,SEN-1017,2026-02-24,Tuesday,4,Residential Avenue,Residential,Southbound,2,30,30.4,Clear,23.5,0.0,62,0,0,0,5.0,19.09,8.21
+558,SEN-1018,2026-02-24,Tuesday,5,Ring Road North,Arterial,Northbound,4,115,45.15,Cloudy,33.69,0.26,64,0,1,0,28.69,21.91,26.94
+559,SEN-1019,2026-02-24,Tuesday,6,Airport Link,Expressway,Eastbound,6,219,56.65,Fog,28.72,0.92,66,0,0,0,51.65,21.88,34.38
+560,SEN-1020,2026-02-24,Tuesday,7,Market Junction,Commercial,Southbound,3,283,35.58,Clear,32.02,0.0,75,0,0,0,50.13,27.4,51.64
+561,SEN-1021,2026-02-24,Tuesday,8,Residential Avenue,Residential,Eastbound,2,313,9.42,Clear,27.16,0.0,86,0,1,0,97.05,37.19,93.66
+562,SEN-1022,2026-02-24,Tuesday,9,Ring Road North,Arterial,Westbound,4,367,44.37,Rain,34.63,3.58,75,0,0,0,58.22,29.49,59.82
+563,SEN-1023,2026-02-24,Tuesday,10,Tech Park Gate,Business,Eastbound,4,193,40.42,Rain,37.19,3.79,68,0,0,0,51.43,23.91,36.01
+564,SEN-1024,2026-02-24,Tuesday,11,Ring Road North,Arterial,Northbound,4,225,31.26,Clear,22.11,0.0,69,1,0,0,51.26,24.66,49.99
+565,SEN-1025,2026-02-24,Tuesday,12,Ring Road North,Arterial,Eastbound,4,199,54.1,Clear,30.77,0.0,68,0,0,0,21.05,27.27,27.23
+566,SEN-1026,2026-02-24,Tuesday,13,Airport Link,Expressway,Westbound,6,222,51.59,Heavy Rain,30.84,24.38,66,0,0,0,48.78,28.51,41.05
+567,SEN-1027,2026-02-24,Tuesday,14,University Circle,Institutional,Southbound,3,119,30.71,Rain,20.13,8.58,66,0,0,0,35.09,25.94,31.31
+568,SEN-1028,2026-02-24,Tuesday,15,Residential Avenue,Residential,Northbound,2,98,35.71,Clear,32.07,0.0,68,0,0,0,27.95,26.61,26.82
+569,SEN-1029,2026-02-24,Tuesday,16,Ring Road North,Arterial,Westbound,4,278,43.83,Rain,25.99,7.13,71,0,0,0,45.55,27.2,47.64
+570,SEN-1030,2026-02-24,Tuesday,17,Market Junction,Commercial,Southbound,3,319,19.94,Rain,26.81,2.91,77,0,0,0,64.8,33.2,67.8
+571,SEN-1031,2026-02-24,Tuesday,18,Tech Park Gate,Business,Northbound,4,328,38.05,Cloudy,34.33,0.84,73,0,0,0,55.46,27.25,48.08
+572,SEN-1032,2026-02-24,Tuesday,19,Tech Park Gate,Business,Westbound,4,361,31.57,Fog,18.4,1.29,75,0,0,0,72.7,30.14,63.8
+573,SEN-1033,2026-02-24,Tuesday,20,Market Junction,Commercial,Northbound,3,147,23.29,Clear,22.55,0.0,68,0,1,0,35.36,24.66,34.82
+574,SEN-1034,2026-02-24,Tuesday,21,Tech Park Gate,Business,Northbound,4,179,46.28,Clear,24.6,0.0,67,0,0,0,32.17,25.99,24.49
+575,SEN-1035,2026-02-24,Tuesday,22,Airport Link,Expressway,Westbound,6,240,70.92,Clear,34.11,0.0,66,0,0,0,26.86,22.44,21.89
+576,SEN-1000,2026-02-24,Tuesday,23,Residential Avenue,Residential,Northbound,2,94,30.6,Clear,32.16,0.0,67,0,0,0,35.08,25.71,25.73
+577,SEN-1001,2026-02-25,Wednesday,0,Ring Road North,Arterial,Southbound,4,82,54.74,Clear,23.83,0.0,63,0,0,0,15.52,17.33,11.22
+578,SEN-1002,2026-02-25,Wednesday,1,Tech Park Gate,Business,Southbound,4,74,43.21,Cloudy,33.67,0.52,63,0,0,0,6.62,18.69,13.33
+579,SEN-1003,2026-02-25,Wednesday,2,Residential Avenue,Residential,Northbound,2,31,17.34,Heavy Rain,35.63,26.03,62,0,0,0,29.93,22.76,29.28
+580,SEN-1004,2026-02-25,Wednesday,3,Tech Park Gate,Business,Southbound,4,113,43.1,Clear,21.04,0.0,64,0,0,0,17.34,21.9,15.46
+581,SEN-1005,2026-02-25,Wednesday,4,Airport Link,Expressway,Westbound,6,117,72.56,Clear,24.93,0.0,63,0,0,0,12.83,21.38,10.67
+582,SEN-1006,2026-02-25,Wednesday,5,Airport Link,Expressway,Southbound,6,105,68.9,Clear,27.34,0.0,62,0,0,0,23.84,20.93,9.58
+583,SEN-1007,2026-02-25,Wednesday,6,Ring Road North,Arterial,Northbound,4,201,49.09,Clear,35.63,0.0,68,0,0,0,39.24,19.82,27.51
+584,SEN-1008,2026-02-25,Wednesday,7,Market Junction,Commercial,Eastbound,3,365,20.58,Rain,28.0,2.63,80,0,0,0,77.99,32.25,76.2
+585,SEN-1009,2026-02-25,Wednesday,8,Airport Link,Expressway,Westbound,6,369,58.85,Clear,22.2,0.0,70,0,0,0,40.88,24.71,33.66
+586,SEN-1010,2026-02-25,Wednesday,9,Airport Link,Expressway,Eastbound,6,425,58.19,Rain,31.08,9.7,71,0,0,0,47.71,32.61,48.37
+587,SEN-1011,2026-02-25,Wednesday,10,Tech Park Gate,Business,Southbound,4,188,35.66,Clear,31.65,0.0,67,0,1,0,41.48,25.35,33.73
+588,SEN-1012,2026-02-25,Wednesday,11,Market Junction,Commercial,Southbound,3,178,33.28,Clear,21.79,0.0,69,0,0,0,38.76,25.84,32.48
+589,SEN-1013,2026-02-25,Wednesday,12,Ring Road North,Arterial,Southbound,4,205,48.55,Rain,28.08,6.51,68,0,0,0,51.07,26.18,37.65
+590,SEN-1014,2026-02-25,Wednesday,13,Airport Link,Expressway,Eastbound,6,234,60.86,Cloudy,28.6,0.5,66,0,1,0,42.48,23.4,32.55
+591,SEN-1015,2026-02-25,Wednesday,14,Market Junction,Commercial,Southbound,3,205,33.7,Clear,24.33,0.0,71,0,0,0,39.47,27.94,37.4
+592,SEN-1016,2026-02-25,Wednesday,15,Ring Road North,Arterial,Eastbound,4,175,48.99,Cloudy,32.92,0.15,67,0,0,0,32.81,23.85,27.15
+593,SEN-1017,2026-02-25,Wednesday,16,Market Junction,Commercial,Southbound,3,178,27.94,Rain,23.17,3.12,69,0,0,0,49.02,27.46,42.08
+594,SEN-1018,2026-02-25,Wednesday,17,University Circle,Institutional,Westbound,3,266,28.72,Clear,35.54,0.0,74,0,0,0,61.0,28.27,48.53
+595,SEN-1019,2026-02-25,Wednesday,18,Ring Road North,Arterial,Westbound,4,320,47.16,Clear,23.33,0.0,73,0,0,0,43.74,25.42,43.79
+596,SEN-1020,2026-02-25,Wednesday,19,Tech Park Gate,Business,Eastbound,4,315,27.8,Heavy Rain,26.51,18.9,73,0,0,0,74.82,28.58,63.91
+597,SEN-1021,2026-02-25,Wednesday,20,Market Junction,Commercial,Westbound,3,179,19.54,Rain,29.58,8.74,69,0,1,0,60.71,28.72,50.26
+598,SEN-1022,2026-02-25,Wednesday,21,Ring Road North,Arterial,Northbound,4,212,45.58,Cloudy,20.29,0.02,68,0,0,0,30.9,22.58,32.21
+599,SEN-1023,2026-02-25,Wednesday,22,University Circle,Institutional,Southbound,3,138,25.06,Rain,33.63,5.19,67,0,0,0,36.2,25.09,34.78
+600,SEN-1024,2026-02-25,Wednesday,23,Residential Avenue,Residential,Northbound,2,153,24.86,Cloudy,18.95,1.47,72,0,0,0,49.9,28.41,45.07
+601,SEN-1025,2026-02-26,Thursday,0,University Circle,Institutional,Eastbound,3,44,30.47,Cloudy,24.06,0.89,62,0,1,0,12.56,20.35,19.23
+602,SEN-1026,2026-02-26,Thursday,1,Market Junction,Commercial,Eastbound,3,136,20.83,Heavy Rain,37.92,31.55,67,0,0,0,51.51,28.83,45.61
+603,SEN-1027,2026-02-26,Thursday,2,University Circle,Institutional,Westbound,3,48,33.76,Rain,25.65,7.99,62,0,0,0,29.7,20.83,18.36
+604,SEN-1028,2026-02-26,Thursday,3,Residential Avenue,Residential,Northbound,2,30,28.58,Cloudy,35.58,1.18,62,0,0,0,5.0,19.96,11.41
+605,SEN-1029,2026-02-26,Thursday,4,Market Junction,Commercial,Westbound,3,70,40.86,Cloudy,26.17,0.99,63,0,0,0,16.46,21.76,15.97
+606,SEN-1030,2026-02-26,Thursday,5,Ring Road North,Arterial,Eastbound,4,174,49.1,Cloudy,30.73,0.53,67,0,0,0,32.44,20.39,27.01
+607,SEN-1031,2026-02-26,Thursday,6,Residential Avenue,Residential,Southbound,2,40,17.04,Clear,30.64,0.0,63,0,1,0,38.02,25.38,18.95
+608,SEN-1032,2026-02-26,Thursday,7,Ring Road North,Arterial,Northbound,4,320,48.02,Clear,20.85,0.0,73,0,0,0,60.47,25.93,43.79
+609,SEN-1033,2026-02-26,Thursday,8,Residential Avenue,Residential,Eastbound,2,306,15.84,Rain,25.67,11.06,85,0,0,0,100.0,37.7,93.35
+610,SEN-1034,2026-02-26,Thursday,9,Residential Avenue,Residential,Northbound,2,276,15.36,Clear,18.33,0.0,83,0,1,0,90.71,37.16,83.54
+611,SEN-1035,2026-02-26,Thursday,10,University Circle,Institutional,Southbound,3,147,18.53,Heavy Rain,31.19,28.1,68,0,0,0,49.51,26.65,47.62
+612,SEN-1000,2026-02-26,Thursday,11,Residential Avenue,Residential,Eastbound,2,92,31.83,Clear,24.82,0.0,67,0,0,0,28.18,19.09,25.18
+613,SEN-1001,2026-02-26,Thursday,12,Tech Park Gate,Business,Southbound,4,166,32.85,Fog,35.29,0.38,66,0,0,0,41.82,27.21,37.12
+614,SEN-1002,2026-02-26,Thursday,13,Airport Link,Expressway,Eastbound,6,285,65.04,Cloudy,21.4,1.18,67,0,0,0,29.01,23.53,29.2
+615,SEN-1003,2026-02-26,Thursday,14,University Circle,Institutional,Westbound,3,110,31.98,Cloudy,26.67,1.27,66,0,0,0,30.17,22.78,23.27
+616,SEN-1004,2026-02-26,Thursday,15,Ring Road North,Arterial,Eastbound,4,222,54.58,Cloudy,32.87,0.84,69,0,0,0,40.39,24.46,33.58
+617,SEN-1005,2026-02-26,Thursday,16,Tech Park Gate,Business,Northbound,4,208,40.33,Cloudy,34.52,1.42,68,0,0,0,35.6,22.76,31.66
+618,SEN-1006,2026-02-26,Thursday,17,Airport Link,Expressway,Eastbound,6,383,57.74,Fog,33.87,0.04,70,0,0,0,55.69,29.39,49.34
+619,SEN-1007,2026-02-26,Thursday,18,Airport Link,Expressway,Westbound,6,421,64.96,Cloudy,20.01,0.74,71,0,0,0,46.92,27.1,41.61
+620,SEN-1008,2026-02-26,Thursday,19,University Circle,Institutional,Eastbound,3,327,19.13,Rain,24.18,10.33,78,0,0,0,82.09,30.98,69.26
+621,SEN-1009,2026-02-26,Thursday,20,University Circle,Institutional,Southbound,3,124,31.08,Clear,21.22,0.0,66,0,0,0,23.0,23.29,22.62
+622,SEN-1010,2026-02-26,Thursday,21,Market Junction,Commercial,Northbound,3,241,15.32,Clear,31.21,0.0,73,1,0,1,86.35,31.98,73.17
+623,SEN-1011,2026-02-26,Thursday,22,Market Junction,Commercial,Eastbound,3,170,38.69,Clear,27.04,0.0,69,0,0,0,34.76,31.42,31.02
+624,SEN-1012,2026-02-26,Thursday,23,Market Junction,Commercial,Northbound,3,161,31.58,Clear,30.24,0.0,68,0,0,0,16.91,26.71,29.38
+625,SEN-1013,2026-02-27,Friday,0,Ring Road North,Arterial,Southbound,4,83,54.84,Cloudy,31.96,0.04,63,0,0,0,13.71,22.24,14.56
+626,SEN-1014,2026-02-27,Friday,1,Residential Avenue,Residential,Southbound,2,30,37.58,Cloudy,24.0,1.49,62,0,0,0,23.94,24.01,11.41
+627,SEN-1015,2026-02-27,Friday,2,Residential Avenue,Residential,Eastbound,2,56,33.55,Cloudy,34.19,0.46,64,0,0,0,23.32,17.59,18.53
+628,SEN-1016,2026-02-27,Friday,3,University Circle,Institutional,Southbound,3,67,38.18,Cloudy,23.37,0.88,63,0,0,0,23.36,17.52,15.42
+629,SEN-1017,2026-02-27,Friday,4,Ring Road North,Arterial,Westbound,4,96,55.63,Cloudy,21.98,0.46,64,0,0,0,27.9,21.62,16.34
+630,SEN-1018,2026-02-27,Friday,5,University Circle,Institutional,Northbound,3,73,29.66,Cloudy,25.11,1.36,64,0,0,0,15.21,22.98,16.52
+631,SEN-1019,2026-02-27,Friday,6,Airport Link,Expressway,Northbound,6,222,65.16,Cloudy,18.82,0.13,66,0,0,0,27.5,20.15,23.45
+632,SEN-1020,2026-02-27,Friday,7,University Circle,Institutional,Northbound,3,303,14.64,Rain,29.99,9.72,76,0,1,0,69.06,30.64,72.88
+633,SEN-1021,2026-02-27,Friday,8,Tech Park Gate,Business,Northbound,4,299,38.92,Clear,22.31,0.0,72,0,0,0,47.39,26.04,40.92
+634,SEN-1022,2026-02-27,Friday,9,Residential Avenue,Residential,Southbound,2,215,27.82,Clear,26.58,0.0,77,0,0,0,60.64,30.77,58.84
+635,SEN-1023,2026-02-27,Friday,10,Ring Road North,Arterial,Eastbound,4,198,51.23,Clear,18.74,0.0,68,0,0,0,32.33,22.59,27.09
+636,SEN-1024,2026-02-27,Friday,11,Airport Link,Expressway,Southbound,6,270,62.14,Clear,29.01,0.0,67,0,0,0,23.53,26.83,24.63
+637,SEN-1025,2026-02-27,Friday,12,Airport Link,Expressway,Northbound,6,216,71.41,Clear,22.19,0.0,66,0,0,0,30.36,23.16,19.71
+638,SEN-1026,2026-02-27,Friday,13,Residential Avenue,Residential,Southbound,2,68,32.34,Clear,37.69,0.0,65,0,0,0,28.52,24.16,18.61
+639,SEN-1027,2026-02-27,Friday,14,Ring Road North,Arterial,Westbound,4,214,38.58,Rain,35.58,5.0,68,0,1,0,40.02,26.88,46.88
+640,SEN-1028,2026-02-27,Friday,15,Tech Park Gate,Business,Westbound,4,199,41.11,Cloudy,37.0,0.08,68,0,0,0,38.08,22.73,30.43
+641,SEN-1029,2026-02-27,Friday,16,Ring Road North,Arterial,Eastbound,4,240,28.68,Heavy Rain,19.16,26.64,70,0,1,0,74.98,28.91,61.64
+642,SEN-1030,2026-02-27,Friday,17,Tech Park Gate,Business,Eastbound,4,348,35.75,Clear,26.08,0.0,74,0,0,0,60.04,25.74,47.62
+643,SEN-1031,2026-02-27,Friday,18,Market Junction,Commercial,Southbound,3,347,26.12,Clear,24.97,0.0,79,0,0,0,81.15,31.0,63.31
+644,SEN-1032,2026-02-27,Friday,19,Tech Park Gate,Business,Southbound,4,312,36.06,Clear,23.14,0.0,73,0,0,0,42.54,28.48,42.69
+645,SEN-1033,2026-02-27,Friday,20,Tech Park Gate,Business,Southbound,4,210,43.59,Clear,31.35,0.0,68,0,0,0,32.08,25.12,28.74
+646,SEN-1034,2026-02-27,Friday,21,Tech Park Gate,Business,Eastbound,4,162,41.83,Clear,23.26,0.0,66,0,0,0,25.93,27.89,22.17
+647,SEN-1035,2026-02-27,Friday,22,Ring Road North,Arterial,Westbound,4,183,46.26,Clear,29.87,0.0,67,0,1,0,33.89,24.86,33.04
+648,SEN-1000,2026-02-27,Friday,23,University Circle,Institutional,Westbound,3,116,33.45,Clear,33.76,0.0,66,0,0,0,27.76,21.96,21.16
+649,SEN-1001,2026-02-28,Saturday,0,Ring Road North,Arterial,Westbound,4,74,52.6,Rain,22.17,3.35,63,0,0,0,34.47,19.43,19.73
+650,SEN-1002,2026-02-28,Saturday,1,Tech Park Gate,Business,Westbound,4,49,47.47,Clear,28.9,0.0,62,0,0,0,8.98,19.92,6.71
+651,SEN-1003,2026-02-28,Saturday,2,Market Junction,Commercial,Northbound,3,30,43.97,Rain,32.86,2.7,61,0,0,0,8.76,18.85,15.07
+652,SEN-1004,2026-02-28,Saturday,3,Airport Link,Expressway,Northbound,6,105,72.93,Clear,29.71,0.0,62,0,0,0,18.61,18.09,9.58
+653,SEN-1005,2026-02-28,Saturday,4,Ring Road North,Arterial,Northbound,4,85,47.94,Clear,18.27,0.0,63,0,0,0,15.48,19.99,11.63
+654,SEN-1006,2026-02-28,Saturday,5,University Circle,Institutional,Eastbound,3,30,35.87,Clear,22.65,0.0,61,0,0,0,10.54,18.56,5.47
+655,SEN-1007,2026-02-28,Saturday,6,Residential Avenue,Residential,Northbound,2,97,31.46,Cloudy,19.6,1.24,68,0,0,0,35.14,23.86,29.75
+656,SEN-1008,2026-02-28,Saturday,7,Ring Road North,Arterial,Westbound,4,270,40.13,Rain,37.59,8.86,71,0,0,0,48.08,29.03,46.55
+657,SEN-1009,2026-02-28,Saturday,8,University Circle,Institutional,Southbound,3,210,29.3,Clear,28.81,0.0,71,0,0,0,35.43,26.92,38.32
+658,SEN-1010,2026-02-28,Saturday,9,Ring Road North,Arterial,Northbound,4,329,52.14,Clear,28.25,0.0,73,0,0,0,52.04,24.85,45.02
+659,SEN-1011,2026-02-28,Saturday,10,Ring Road North,Arterial,Eastbound,4,212,41.1,Heavy Rain,36.09,29.72,68,0,0,0,50.53,31.43,49.81
+660,SEN-1012,2026-02-28,Saturday,11,Airport Link,Expressway,Eastbound,6,208,63.97,Cloudy,30.6,1.48,65,0,0,0,19.83,24.23,22.18
+661,SEN-1013,2026-02-28,Saturday,12,Tech Park Gate,Business,Southbound,4,115,40.23,Clear,25.86,0.0,64,0,1,0,19.02,21.58,23.74
+662,SEN-1014,2026-02-28,Saturday,13,University Circle,Institutional,Westbound,3,123,24.72,Fog,21.99,0.16,66,0,0,0,47.24,27.34,36.84
+663,SEN-1015,2026-02-28,Saturday,14,University Circle,Institutional,Eastbound,3,46,34.2,Clear,20.25,0.0,62,0,0,0,5.0,20.11,8.39
+664,SEN-1016,2026-02-28,Saturday,15,Residential Avenue,Residential,Northbound,2,35,32.99,Cloudy,31.52,0.08,62,0,0,0,16.38,22.28,12.78
+665,SEN-1017,2026-02-28,Saturday,16,Tech Park Gate,Business,Southbound,4,123,38.67,Cloudy,27.1,0.73,65,0,0,0,25.32,19.86,20.03
+666,SEN-1018,2026-02-28,Saturday,17,University Circle,Institutional,Northbound,3,209,34.28,Clear,34.33,0.0,71,0,0,0,36.02,25.12,38.13
+667,SEN-1019,2026-02-28,Saturday,18,University Circle,Institutional,Westbound,3,340,27.98,Clear,22.38,0.0,78,0,0,1,77.97,32.04,72.04
+668,SEN-1020,2026-02-28,Saturday,19,University Circle,Institutional,Southbound,3,218,23.04,Cloudy,20.07,0.69,72,0,0,0,43.97,25.97,42.98
+669,SEN-1021,2026-02-28,Saturday,20,Market Junction,Commercial,Southbound,3,121,16.44,Clear,37.3,0.0,66,1,0,0,46.79,27.56,41.28
+670,SEN-1022,2026-02-28,Saturday,21,University Circle,Institutional,Westbound,3,69,30.82,Cloudy,28.06,1.41,63,0,0,0,17.64,24.43,15.79
+671,SEN-1023,2026-02-28,Saturday,22,Airport Link,Expressway,Northbound,6,181,65.4,Cloudy,18.59,0.97,65,0,0,0,37.86,22.16,19.71
+672,SEN-1024,2026-02-28,Saturday,23,Residential Avenue,Residential,Westbound,2,30,31.39,Clear,28.12,0.0,62,0,0,0,22.15,18.12,8.21
+673,SEN-1025,2026-03-01,Sunday,0,Ring Road North,Arterial,Southbound,4,56,58.4,Clear,24.8,0.0,62,0,0,0,5.0,20.87,7.66
+674,SEN-1026,2026-03-01,Sunday,1,Residential Avenue,Residential,Northbound,2,30,36.4,Clear,33.5,0.0,62,0,0,0,12.38,23.2,8.21
+675,SEN-1027,2026-03-01,Sunday,2,Ring Road North,Arterial,Northbound,4,80,57.22,Clear,26.55,0.0,63,0,0,0,10.71,19.99,10.95
+676,SEN-1028,2026-03-01,Sunday,3,University Circle,Institutional,Southbound,3,30,35.97,Clear,29.16,0.0,61,0,0,0,6.83,19.28,5.47
+677,SEN-1029,2026-03-01,Sunday,4,Residential Avenue,Residential,Southbound,2,30,33.51,Clear,25.0,0.0,62,0,0,0,8.74,17.08,8.21
+678,SEN-1030,2026-03-01,Sunday,5,Ring Road North,Arterial,Westbound,4,30,46.89,Clear,33.28,0.0,61,0,0,0,13.74,16.04,4.11
+679,SEN-1031,2026-03-01,Sunday,6,Ring Road North,Arterial,Westbound,4,111,55.6,Clear,36.28,0.0,64,0,1,0,22.62,22.34,23.19
+680,SEN-1032,2026-03-01,Sunday,7,Tech Park Gate,Business,Northbound,4,304,36.62,Cloudy,34.47,0.92,72,0,0,0,43.03,30.88,44.8
+681,SEN-1033,2026-03-01,Sunday,8,Ring Road North,Arterial,Eastbound,4,260,42.63,Clear,37.68,0.0,70,0,1,0,46.03,33.55,43.58
+682,SEN-1034,2026-03-01,Sunday,9,Ring Road North,Arterial,Northbound,4,338,40.08,Rain,20.93,5.22,74,0,0,0,51.8,27.53,55.85
+683,SEN-1035,2026-03-01,Sunday,10,Market Junction,Commercial,Westbound,3,139,22.77,Clear,27.49,0.0,67,0,1,0,27.11,24.1,33.36
+684,SEN-1000,2026-03-01,Sunday,11,Ring Road North,Arterial,Westbound,4,136,43.18,Heavy Rain,21.2,19.33,65,0,0,0,45.16,28.01,39.41
+685,SEN-1001,2026-03-01,Sunday,12,Airport Link,Expressway,Westbound,6,183,64.65,Clear,34.99,0.0,65,0,0,0,27.16,22.7,16.69
+686,SEN-1002,2026-03-01,Sunday,13,Residential Avenue,Residential,Westbound,2,97,27.26,Cloudy,21.46,0.97,68,0,0,0,35.55,22.07,29.75
+687,SEN-1003,2026-03-01,Sunday,14,Airport Link,Expressway,Southbound,6,202,69.1,Clear,21.16,0.0,65,0,0,0,22.41,18.65,18.43
+688,SEN-1004,2026-03-01,Sunday,15,University Circle,Institutional,Northbound,3,72,34.6,Rain,20.01,2.18,64,0,0,0,12.03,23.35,22.74
+689,SEN-1005,2026-03-01,Sunday,16,University Circle,Institutional,Northbound,3,80,32.87,Clear,21.13,0.0,64,0,0,0,12.78,22.17,14.6
+690,SEN-1006,2026-03-01,Sunday,17,University Circle,Institutional,Northbound,3,205,24.89,Rain,35.65,6.38,71,0,0,0,35.61,27.08,47.0
+691,SEN-1007,2026-03-01,Sunday,18,University Circle,Institutional,Westbound,3,270,23.4,Rain,21.43,4.91,75,0,0,0,64.8,30.51,58.86
+692,SEN-1008,2026-03-01,Sunday,19,Residential Avenue,Residential,Westbound,2,274,19.8,Clear,34.6,0.0,82,0,0,0,81.78,31.54,74.99
+693,SEN-1009,2026-03-01,Sunday,20,Airport Link,Expressway,Westbound,6,230,62.12,Clear,24.01,0.0,66,0,0,0,21.36,22.71,20.98
+694,SEN-1010,2026-03-01,Sunday,21,University Circle,Institutional,Westbound,3,95,29.42,Clear,33.85,0.0,65,0,1,0,39.01,19.94,25.33
+695,SEN-1011,2026-03-01,Sunday,22,Residential Avenue,Residential,Northbound,2,55,35.65,Clear,22.51,0.0,64,0,0,0,15.3,20.44,15.05
+696,SEN-1012,2026-03-01,Sunday,23,Ring Road North,Arterial,Westbound,4,164,55.11,Clear,37.03,0.0,66,0,0,0,35.24,24.1,22.44
+697,SEN-1013,2026-03-02,Monday,0,Airport Link,Expressway,Northbound,6,158,67.83,Cloudy,29.4,0.5,64,0,0,0,34.82,19.15,17.61
+698,SEN-1014,2026-03-02,Monday,1,Airport Link,Expressway,Eastbound,6,121,66.79,Cloudy,34.08,0.34,63,0,0,0,18.71,24.65,14.24
+699,SEN-1015,2026-03-02,Monday,2,Ring Road North,Arterial,Southbound,4,119,50.59,Cloudy,24.85,1.44,64,0,0,0,23.46,22.05,19.48
+700,SEN-1016,2026-03-02,Monday,3,Tech Park Gate,Business,Westbound,4,69,47.56,Cloudy,18.81,1.15,62,0,0,0,13.49,19.81,12.64
+701,SEN-1017,2026-03-02,Monday,4,Tech Park Gate,Business,Westbound,4,103,15.45,Fog,36.27,0.96,64,1,1,0,56.49,30.66,55.69
+702,SEN-1018,2026-03-02,Monday,5,Residential Avenue,Residential,Northbound,2,30,29.12,Cloudy,29.26,0.99,62,0,0,0,14.13,23.22,11.41
+703,SEN-1019,2026-03-02,Monday,6,Ring Road North,Arterial,Eastbound,4,218,51.71,Clear,25.9,0.0,69,0,0,0,46.18,24.55,29.83
+704,SEN-1020,2026-03-02,Monday,7,Airport Link,Expressway,Eastbound,6,395,61.55,Rain,23.46,5.53,70,0,0,0,36.55,25.44,45.64
+705,SEN-1021,2026-03-02,Monday,8,Tech Park Gate,Business,Northbound,4,335,40.93,Clear,19.16,0.0,73,0,0,0,48.96,25.44,45.84
+706,SEN-1022,2026-03-02,Monday,9,University Circle,Institutional,Southbound,3,275,21.24,Cloudy,33.45,0.71,75,0,0,0,56.51,30.12,53.38
+707,SEN-1023,2026-03-02,Monday,10,Market Junction,Commercial,Northbound,3,147,41.61,Clear,22.04,0.0,68,0,0,0,37.93,22.77,26.82
+708,SEN-1024,2026-03-02,Monday,11,University Circle,Institutional,Southbound,3,164,29.22,Rain,24.82,11.75,69,0,0,0,40.3,27.06,39.52
+709,SEN-1025,2026-03-02,Monday,12,University Circle,Institutional,Westbound,3,182,22.75,Fog,35.13,0.23,70,0,0,0,54.13,27.19,47.61
+710,SEN-1026,2026-03-02,Monday,13,Airport Link,Expressway,Southbound,6,250,64.29,Clear,35.25,0.0,66,0,0,0,32.02,22.77,22.81
+711,SEN-1027,2026-03-02,Monday,14,Ring Road North,Arterial,Eastbound,4,240,55.1,Clear,24.05,0.0,70,0,0,0,50.81,27.77,32.84
+712,SEN-1028,2026-03-02,Monday,15,Residential Avenue,Residential,Northbound,2,102,19.42,Rain,31.14,5.24,68,0,1,0,59.45,31.12,45.52
+713,SEN-1029,2026-03-02,Monday,16,Residential Avenue,Residential,Westbound,2,114,27.31,Clear,26.46,0.0,69,0,0,0,33.16,24.82,31.2
+714,SEN-1030,2026-03-02,Monday,17,Tech Park Gate,Business,Eastbound,4,277,37.7,Cloudy,21.82,0.68,71,0,0,0,43.27,23.32,41.11
+715,SEN-1031,2026-03-02,Monday,18,Residential Avenue,Residential,Southbound,2,228,20.86,Clear,23.85,0.0,79,0,0,0,71.72,30.37,62.4
+716,SEN-1032,2026-03-02,Monday,19,Airport Link,Expressway,Northbound,6,405,60.95,Cloudy,37.2,0.48,71,0,0,0,36.13,29.04,40.15
+717,SEN-1033,2026-03-02,Monday,20,Tech Park Gate,Business,Northbound,4,188,46.22,Clear,32.06,0.0,67,0,0,0,28.62,23.34,25.73
+718,SEN-1034,2026-03-02,Monday,21,Ring Road North,Arterial,Eastbound,4,184,50.57,Cloudy,34.65,0.08,67,0,0,0,22.55,19.63,28.38
+719,SEN-1035,2026-03-02,Monday,22,Airport Link,Expressway,Northbound,6,259,49.91,Heavy Rain,23.25,21.74,67,0,0,0,44.24,26.07,44.43
+720,SEN-1000,2026-03-02,Monday,23,Market Junction,Commercial,Eastbound,3,206,36.83,Clear,30.29,0.0,71,0,0,0,48.82,27.55,37.59
